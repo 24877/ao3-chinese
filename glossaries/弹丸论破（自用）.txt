@@ -1,4 +1,4 @@
-版本号：1.2.11
+版本号：1.2.12
 维护者：你
 更新时间：2026-11-15
 
@@ -14,6 +14,7 @@ Hinata Hajime = 日向 创
 Kamukura Izuru = 神座 出流
 Kamakura Izuru = 神座 出流
 Komaeda Nagito = 狛枝 凪斗
+Komeda：狛枝
 Naito：凪斗
 Nanami Chiaki = 七海 千秋
 Nanami Chaiki = 七海 千秋
@@ -22,6 +23,7 @@ Kuzuryuu Fuyuhiko = 九头龙 冬彦
 Pekoyama Peko = 边古山 佩子
 Koizumi Mahiru = 小泉 真昼
 Saionji Hiyoko = 西园寺 日寄子
+Hyoko：日寄子
 Nidai Nekomaru = 二大 猫丸
 Owari Akane = 终里 赤音
 Soda Kazuichi = 左右田 和一
@@ -114,6 +116,7 @@ Gekkogahara Miaya = 月光原 美彩
 Izayoi Sonosuke = 十六夜 惣之助
 Izayoi Sohnosuke = 十六夜 惣之助
 Munakata Kyosuke = 宗方 京助
+Kyosuke：京助
 Bandai Daisaku = 万代 大作
 Great Gozu：格雷特 戈兹
 
@@ -204,6 +207,7 @@ E-handbook：电子手册
 Warriors of Hope：希望战士
 Towa City：塔和市
 Big Mac：苗木
+Bic Mac：苗木
 Cheerio：千寻 
 Junkuro：盾子（战刃骸饰）
 Monopad：黑白熊平板
