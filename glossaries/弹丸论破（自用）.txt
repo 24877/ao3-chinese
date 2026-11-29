@@ -1,4 +1,4 @@
-版本号：1.2.12
+版本号：1.2.13
 维护者：你
 更新时间：2026-11-15
 
@@ -47,6 +47,7 @@ Naegi Makoto = 苗木 诚
 Naegi Komaru = 苗木 困
 Kirigiri Kyoko = 雾切 响子
 Kirigiri Kyouko = 雾切 响子
+Kiri：雾切
 Maizono Sayaka = 舞园 沙耶香
 Kuwata Leon = 桑田 怜恩
 Togami Byakuya = 十神 白夜
@@ -119,6 +120,7 @@ Munakata Kyosuke = 宗方 京助
 Kyosuke：京助
 Bandai Daisaku = 万代 大作
 Great Gozu：格雷特 戈兹
+Kirigiri Fuhito = 雾切 不比等
 
 // 外传 绝对绝望少女
 Towa Monaca = 塔和 最中
