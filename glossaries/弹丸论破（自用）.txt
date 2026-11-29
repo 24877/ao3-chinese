@@ -54,6 +54,7 @@ Togami Byakuya = 十神 白夜
 Fukawa Toko = 腐川 冬子
 Fukawa Touko = 腐川 冬子
 Genocider Syo = 灭族者 翔
+Genocider Jack：灭族者翔
 Genocide Jack：灭族者翔
 Genocide Jill：灭族者翔
 Asahina Aoi = 朝日奈 葵
