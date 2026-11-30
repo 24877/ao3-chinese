@@ -1,4 +1,4 @@
-版本号：1.2.8
+版本号：1.2.9
 维护者：你
 更新时间：2026-11-16
 
@@ -347,9 +347,10 @@ Honourary Marleyan：名誉马莱人
 // === 地理与设施 ===
 Shiganshina District：希干希纳区
 Trost District：托洛斯特区
+Karanes District：卡兰内斯区
 Orvud District：奥尔福德区
-District = 区
-Utgard Castle = 乌特迦德 城堡
+Utgard Castle：乌特迦德城堡
+Utgard：乌特迦德
 Rakugo Village：拉加科村
 Ragako Village：拉加科村
 Liberio Internment Zone：雷贝利欧收容区
