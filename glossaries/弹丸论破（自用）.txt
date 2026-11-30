@@ -1,4 +1,4 @@
-版本号：1.2.13
+版本号：1.2.14
 维护者：你
 更新时间：2026-11-15
 
@@ -13,6 +13,7 @@ you Ultimates：你们这些超高校级
 Hinata Hajime = 日向 创
 Kamukura Izuru = 神座 出流
 Kamakura Izuru = 神座 出流
+Kamu：神座
 Komaeda Nagito = 狛枝 凪斗
 Komeda：狛枝
 Naito：凪斗
@@ -33,6 +34,7 @@ Tanaka Gundam = 田中 眼蛇梦
 Tsumiki Mikan = 罪木 蜜柑
 Mioda Ibuki = 澪田 唯吹
 Hanamura Teruteru = 花村 辉辉
+Teru：辉辉
 Mitarai Ryota = 御手洗 亮太
 Kuzuryu Natsumi = 九头龙 夏美
 Sato：佐藤
