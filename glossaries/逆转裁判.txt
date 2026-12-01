@@ -1,4 +1,4 @@
-版本号：1.1.2
+版本号：1.1.3
 维护者：你
 更新时间：2026-11-15
 
@@ -29,7 +29,9 @@ Kidzuki Kokone = 希月 心音
 Athena Cykes = 希月 心音
 Nahyuta Sahdmadhi = 那由他·萨德马迪
 Naruhodou Ayame = 成步堂 美贯
-Wright Trucy = 成步堂 美贯
+Wright Trucy：成步堂美贯
+Trucy Wright：成步堂美贯
+Trucy：美贯
 Mitsurugi Reiji = 御剑 怜侍
 Edgeworth Miles = 御剑 怜侍
 Ayasato Chihiro = 绫里 千寻
