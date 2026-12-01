@@ -1,10 +1,12 @@
-版本号：1.2.14
+版本号：1.2.15
 维护者：你
 更新时间：2026-11-15
 
 词条
 // 此区域区分大小写，用于翻译人名等专有名词
 Sonia Nevermind = 索尼娅·内瓦麦
+sonia：索尼娅
+Kaz：和一
 you Ultimates：你们这些超高校级
 
 通用词条
@@ -31,6 +33,7 @@ Soda Kazuichi = 左右田 和一
 Souda Kazuichi = 左右田 和一
 Tanaka Gundham = 田中 眼蛇梦
 Tanaka Gundam = 田中 眼蛇梦
+Ghundam：眼蛇梦
 Tsumiki Mikan = 罪木 蜜柑
 Mioda Ibuki = 澪田 唯吹
 Hanamura Teruteru = 花村 辉辉
