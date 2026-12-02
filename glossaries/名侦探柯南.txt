@@ -1,4 +1,4 @@
-版本号：1.0.4
+版本号：1.0.5
 维护者：你
 更新时间：2026-10-23
 
@@ -126,35 +126,35 @@ Snake = 斯内克
 
 // ===== 通用词条：不区分大小写，设定与概念 =====
 通用词条
-Detective Conan = 名侦探柯南
-Case Closed = 名侦探柯南
-Black Organization = 黑衣组织
-Wine Cellar = 酒厂
-APTX4869 = APTX4869
-Apoptoxin 4869 = APTX4869
-Silver Bullet = 银色子弹
-Teitan Elementary = 帝丹小学
-Teitan High School = 帝丹高中
-Mouri Detective Agency = 毛利侦探事务所
-Shinichi = 新一
-Kaito = 快斗
-Beika Town = 米花町
-Beika = 米花
-Tropical Land = 多罗碧加乐园
-Poirot Cafe = 波洛咖啡厅
-Junior Detective League = 少年侦探团
-Detective Boys = 少年侦探团
-Tokyo Metropolitan Police = 警视厅
-PSB = 公安警察
-Public Security Bureau = 公安警察
-FBI = 联邦调查局
-CIA = 中央情报局
-MI6 = 军情六处
-Ransom = 赎金
-Alibi = 不在场证明
-Murder Case = 杀人案
-Anesthetic Watch = 手表麻醉枪
-Voice-Changing Bowtie = 蝴蝶结变声器
-Tracking Glasses = 追踪眼镜
-Detective Badge = 侦探团徽章
-Turbo Engine Skateboard = 涡轮滑板
+Detective Conan：名侦探柯南
+Case Closed：名侦探柯南
+Black Organization：黑衣组织
+Wine Cellar：酒厂
+APTX4869：APTX4869
+Apoptoxin 4869：APTX4869
+Silver Bullet：银色子弹
+Teitan Elementary：帝丹小学
+Teitan High School：帝丹高中
+Mouri Detective Agency：毛利侦探事务所
+Shinichi：新一
+Kaito：快斗
+Beika Town：米花町
+Beika：米花
+Tropical Land：多罗碧加乐园
+Poirot Cafe：波洛咖啡厅
+Junior Detective League：少年侦探团
+Detective Boys：少年侦探团
+Tokyo Metropolitan Police：警视厅
+PSB：公安警察
+Public Security Bureau：公安警察
+FBI：联邦调查局
+CIA：中央情报局
+MI6：军情六处
+Ransom：赎金
+Alibi：不在场证明
+Murder Case：杀人案
+Anesthetic Watch：手表麻醉枪
+Voice-Changing Bowtie：蝴蝶结变声器
+Tracking Glasses：追踪眼镜
+Detective Badge：侦探团徽章
+Turbo Engine Skateboard：涡轮滑板
