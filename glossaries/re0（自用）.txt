@@ -1,4 +1,4 @@
-版本号：1.0.20
+版本号：1.0.21
 维护者：你
 更新时间：2026-10-29
 
@@ -78,12 +78,12 @@ Ryuzu Delma = 琉兹 德尔玛
 Tanza = 坦萨
 Katya Aurelie = 卡蒂娅·奥蕾莉
 Zarestia = 扎雷斯提亚
-Most Beautiful Reaper = 最美的死神
+Most Beautiful Reaper：最美的死神
 Random Attacker = 过路魔
 Four Great Spirits = 四大精灵
-Light Sphere = 光珠
+Light Sphere：光珠
 Lamia Godwin = 拉米亚·戈德温 
-Poison Princess = 毒姬
+Poison Princess：毒姬
 Halibel = 哈利贝尔
 Hornette = 霍内特
 Cecilus Segmunt = 塞西鲁斯·赛格蒙德 
@@ -118,15 +118,15 @@ Daphne = 达芙妮
 Sekhmet = 赛赫麦特
 Carmilla = 卡蜜拉
 Pandora = 潘朵拉
-Blood Bride = 血色新娘
-Sun Princess = 太阳姬
-Divine Dragon = 神龙
+Blood Bride：血色新娘
+Sun Princess：太阳姬
+Divine Dragon：神龙
 Volcanica = 波尔卡尼卡
-Dragon Lord = 龙王
-Holy Dragon = 圣龙
-Nine Divine Generals = 九神将
-Blue Lightning = 青色雷光
-Star Gazer = 观星者
+Dragon Lord：龙王
+Holy Dragon：圣龙
+Nine Divine Generals：九神将
+Blue Lightning：青色雷光
+Star Gazer：观星者
 White Whale：白鲸
 Great Rabbit：多兔
 Three Great Witchbeasts：三大魔兽
