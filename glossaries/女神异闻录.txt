@@ -1,4 +1,4 @@
-版本号：1.0.1
+版本号：1.0.2
 维护者：你
 更新时间：2026-10-30
 
@@ -133,35 +133,36 @@ calling card：预告函
 cognitive psience：认知诃学
 cognitive world：认知世界
 featherman：翔羽侠
-Persona = 人格面具
-Shadow = 阴影
-Palace = 殿堂
-Mementos = 印象空间
-Metaverse = 认知世界
-Velvet Room = 天鹅绒房间
-Phantom Thieves = 怪盗团
-Wild Card = 万能之弧
-Arcana = 阿尔卡纳
-Confidant = 协助者
-Social Link = 社群
-Showtime = 联合绝技
-One More = 追加攻击
-Treasure Demon = 宝魔
-Cognition = 认知
-Desire = 欲望
-Secret Treasure = 秘宝
-Distortion = 扭曲
-Awakening = 觉醒
-Fusion = 合体
-Execution = 处刑
-Nav = 异世界导航
-Full Moon Operation = 满月作战
-Dark Hour = 影时间
-Midnight Channel = 深夜电视
-TV World = 电视世界
-Investigation Team = 特别搜查队
-SEES = 特别课外活动部
-Evoker = 召唤器
-All-Out Attack = 总攻击
-Baton Pass = 接力棒
-Technical = 技术攻击
+Persona：人格面具
+Shadow：阴影
+Palace：殿堂
+Mementos：印象空间
+Metaverse：认知世界
+Velvet Room：天鹅绒房间
+Phantom Thieves：怪盗团
+Wild Card：万能之弧
+Arcana：阿尔卡纳
+Confidant：协助者
+Social Link：社群
+Showtime：联合绝技
+One More：追加攻击
+Treasure Demon：宝魔
+Cognition：认知
+Desire：欲望
+Secret Treasure：秘宝
+Distortion：扭曲
+Awakening：觉醒
+Fusion：合体
+Execution：处刑
+Nav：异世界导航
+Full Moon Operation：满月作战
+Dark Hour：影时间
+Midnight Channel：深夜电视
+TV World：电视世界
+Investigation Team：特别搜查队
+SEES：特别课外活动部
+Evoker：召唤器
+All-Out Attack：总攻击
+Baton Pass：接力棒
+Technical：技术攻击
+
