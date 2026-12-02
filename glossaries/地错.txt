@@ -1,4 +1,4 @@
-版本号：1.0.1
+版本号：1.0.2
 维护者：你
 更新时间：2026-10-28
 
@@ -71,46 +71,46 @@ Xenos = 异端儿
 
 通用词条
 // —— 世界观与组织 ——
-Orario = 欧拉丽
-Labyrinth City = 迷宫都市
-Dungeon = 地下城
-Babel = 巴别塔
-Guild = 公会
-Familia = 眷族
-Adventurer = 冒险者
-Supporter = 支援者
-Level 1 = Lv.1
-Level 2 = Lv.2
-Level 3 = Lv.3
-Level 4 = Lv.4
-Level 5 = Lv.5
-Level 6 = Lv.6
-Level 7 = Lv.7
-Status = 能力值
-Basic Abilities = 基础能力
-Development Ability = 发展能力
-Magic = 魔法
-Skill = 技能
-Alias = 称号
-Two-Name = 二名
-Falna = 恩惠
-Arcanum = 神力
-Divinity = 神威
-Magic Stone = 魔石
-Magic Sword = 魔剑
-Spirit Weapon = 精灵武器
-Floor Boss = 楼层主
-Guard Barbarian = 迷宫孤王
-Safe Floor = 安全楼层
-Upper Floors = 上层
-Middle Floors = 中层
-Lower Floors = 下层
-Deep Floors = 深层
-Monster Rex = 迷宫孤王
-Zagreth = 扎格纳特
-Juggernaut = 扎格纳特
-Godslayer = 神之刺客
-Three Great Quests = 三大冒险者委托
-Behemoth = 贝希摩斯
-Leviathan = 利维坦
-One-Eyed Black Dragon = 独眼黑龙
+Orario：欧拉丽
+Labyrinth City：迷宫都市
+Dungeon：地下城
+Babel：巴别塔
+Guild：公会
+Familia：眷族
+Adventurer：冒险者
+Supporter：支援者
+Level 1：Lv.1
+Level 2：Lv.2
+Level 3：Lv.3
+Level 4：Lv.4
+Level 5：Lv.5
+Level 6：Lv.6
+Level 7：Lv.7
+Status：能力值
+Basic Abilities：基础能力
+Development Ability：发展能力
+Magic：魔法
+Skill：技能
+Alias：称号
+Two-Name：二名
+Falna：恩惠
+Arcanum：神力
+Divinity：神威
+Magic Stone：魔石
+Magic Sword：魔剑
+Spirit Weapon：精灵武器
+Floor Boss：楼层主
+Guard Barbarian：迷宫孤王
+Safe Floor：安全楼层
+Upper Floors：上层
+Middle Floors：中层
+Lower Floors：下层
+Deep Floors：深层
+Monster Rex：迷宫孤王
+Zagreth：扎格纳特
+Juggernaut：扎格纳特
+Godslayer：神之刺客
+Three Great Quests：三大冒险者委托
+Behemoth：贝希摩斯
+Leviathan：利维坦
+One-Eyed Black Dragon：独眼黑龙
