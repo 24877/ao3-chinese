@@ -1,4 +1,4 @@
-版本号：1.0.8
+版本号：1.0.9
 维护者：你
 更新时间：2026-10-28
 
@@ -160,24 +160,24 @@ Sports Festival = 体育祭
 Work Study = 职场实习
 
 通用词条
-quirk = 个性
-Quirkless = 无个性
-villain = 敌人
-hero = 英雄
-pro hero = 职业英雄
-hero name = 英雄名
-training = 训练
-mission = 任务
+quirk：个性
+Quirkless：无个性
+villain：敌人
+hero：英雄
+pro hero：职业英雄
+hero name：英雄名
+training：训练
+mission：任务
 the Symbol of Peace：和平的象征
-agency = 英雄事务所
+agency：英雄事务所
 My Hero Academia：我的英雄学院
 Boku no Hero Academia：我的英雄学院
-Hero Course = 英雄科
-Support Course = 支援科
-Support Department = 支援科
-General Studies = 普通科
-Management Course = 经营科
-Business Course = 经营科
+Hero Course：英雄科
+Support Course：支援科
+Support Department：支援科
+General Studies：普通科
+Management Course：经营科
+Business Course：经营科
 entrance exam：入学考试
 proctor：监考官
 sports festival：体育祭
