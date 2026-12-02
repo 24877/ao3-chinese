@@ -1,4 +1,4 @@
-版本号：1.2.16
+版本号：1.2.17
 维护者：你
 更新时间：2026-11-15
 
@@ -8,8 +8,8 @@ Sonia Nevermind = 索尼娅·内瓦麦
 sonia：索尼娅
 Kaz：和一
 Strawberry House：草莓之家 
-Strawberry Tower：草莓之家 
-Grape Tower：葡萄之家 
+Strawberry Tower：草莓塔
+Grape Tower：葡萄塔
 Grape House：葡萄之家 
 Final Dead Room：绝命终结室
 you Ultimates：你们这些超高校级
@@ -187,6 +187,7 @@ Mastermind：黑幕
 Jabberwock Island：贾巴沃克岛
 Jabberwock：贾巴沃克
 Jabberwok：贾巴沃克
+Funhouse：惊奇屋
 Monokuma Rock：黑白熊岩
 New World Program：新世界程序
 Neo World Program：新世界程序
