@@ -1,4 +1,4 @@
-版本号：1.2.15
+版本号：1.2.16
 维护者：你
 更新时间：2026-11-15
 
@@ -53,6 +53,7 @@ Naegi Komaru = 苗木 困
 Kirigiri Kyoko = 雾切 响子
 Kirigiri Kyouko = 雾切 响子
 Kiri：雾切
+Naegiri：苗雾
 Maizono Sayaka = 舞园 沙耶香
 Kuwata Leon = 桑田 怜恩
 Togami Byakuya = 十神 白夜
