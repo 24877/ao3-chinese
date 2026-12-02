@@ -1,4 +1,4 @@
-版本号：1.1.2
+版本号：1.1.3
 维护者：你
 更新时间：2026-10-23
 
@@ -76,8 +76,8 @@ Shokugeki no Soma：食戟之灵
 Totsuki：远月
 Tōtsuki：远月
 Director：总帅
-Polar Star Dormitory = 极星寮
-Polar Star Dorm = 极星寮
+Polar Star Dormitory：极星寮
+Polar Star Dorm：极星寮
 Totsuki Ten Masters：远月十杰
 Council of Ten Masters：十杰评议会
 Council of Ten ：十杰评议会
@@ -92,11 +92,10 @@ Council Seat：十杰席位
 Seventh Seat：第七席
 Tenth Seat：第十席
 "God's Tongue" = 神之舌
-God Tongue = 神之舌
-Regimental Shokugeki = 阵营食戟
-Central = 中枢美食机关
-BLUE = BLUE料理大赛
-Autumn Election = 秋季选拔
+God Tongue：神之舌
+Regimental Shokugeki：阵营食戟
+BLUE = BLUE
+Autumn Election：秋季选拔
 Stagiaire = 实习
-Molecular Gastronomy = 分子料理
+Molecular Gastronomy：分子料理
 "Chef's Table" = 主厨餐桌
