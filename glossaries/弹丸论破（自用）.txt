@@ -18,6 +18,7 @@ you Ultimates：你们这些超高校级
 // 不区分大小写，自动处理复数与连字符
 // 2代 角色
 Hinata Hajime = 日向 创
+Hajimeme：创酱
 Kamukura Izuru = 神座 出流
 Kamakura Izuru = 神座 出流
 Kamu：神座
@@ -233,6 +234,11 @@ Cheerio：千寻
 Junkuro：盾子（战刃骸饰）
 Monopad：黑白熊平板
 Monophone：黑白熊手机
+San-D：San-D
+Jum-P：Jum-P
+Maga-Z：Maga-Z
+Cham-P：Cham-P
+Four Dark Devas of Destruction：破坏神暗黑四天王
 atua：阿图亚
 leader：领袖
 kiyo：是清
