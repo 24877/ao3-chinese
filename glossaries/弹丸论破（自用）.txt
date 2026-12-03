@@ -1,4 +1,4 @@
-版本号：1.2.19
+版本号：1.2.20
 维护者：你
 更新时间：2026-11-15
 
@@ -26,6 +26,7 @@ Kamuhina：神座-日向
 Komaeda Nagito = 狛枝 凪斗
 Komeda：狛枝
 Naito：凪斗
+Komahina：狛日
 Nanami Chiaki = 七海 千秋
 Nanami Chaiki = 七海 千秋
 Kuzuryu Fuyuhiko = 九头龙 冬彦
