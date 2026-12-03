@@ -60,6 +60,7 @@ Naegg：苗木
 Naeggles：苗木
 Kirigiri Kyoko = 雾切 响子
 Kirigiri Kyouko = 雾切 响子
+Kirgiri：雾切
 Kiri：雾切
 Naegiri：苗雾
 Maizono Sayaka = 舞园 沙耶香
