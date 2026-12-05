@@ -1,4 +1,4 @@
-版本号：1.1.3
+版本号：1.1.4
 维护者：你
 更新时间：2026-10-23
 
@@ -68,6 +68,7 @@ Sena Hiromi = 濑奈 广美
 
 通用词条
 // 不区分大小写，机构与概念
+Yukihira Soma = 幸平 创真
 食戟のソーマ：食戟之灵
 Food Wars! Shokugeki no Soma：食戟之灵
 Shokugeki no Soma：食戟之灵
