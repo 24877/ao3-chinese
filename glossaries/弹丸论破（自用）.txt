@@ -1,4 +1,4 @@
-版本号：1.2.22
+版本号：1.2.23
 维护者：你
 更新时间：2026-11-15
 
@@ -279,6 +279,7 @@ Supreme Leader：总统
 Aikido Master：合气道家
 Yakuza：黑道
 Team Manager：经理
+Biker Gang Leader：暴走族
 
 // 超高校级的才能
 Ultimate Talent：超高校级的才能
@@ -318,7 +319,7 @@ Ultimate Cook：超高校级的厨师
 Ultimate Chef：超高校级的厨师
 Ultimate Imposter：超高校级的欺诈师
 Ultimate Impostor：超高校级的欺诈师
-Ultimate Animator：超高校级的动画制作人
+Ultimate Animator：超高校级的动画师
 
 Ultimate Pianist：超高校级的钢琴师
 Ultimate Inventor：超高校级的发明家
