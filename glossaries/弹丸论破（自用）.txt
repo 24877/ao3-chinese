@@ -1,4 +1,4 @@
-版本号：1.2.23
+版本号：1.2.24
 维护者：你
 更新时间：2026-11-15
 
@@ -25,6 +25,7 @@ Hajimeme：创酱
 Kamukura Izuru = 神座 出流
 Kamakura Izuru = 神座 出流
 Kamu：神座
+Kamukamu：神座
 Kamuhina：神座-日向
 Komaeda Nagito = 狛枝 凪斗
 Komeda：狛枝
