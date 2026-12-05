@@ -37,6 +37,7 @@ Nanami Chiaki = 七海 千秋
 Nanami Chaiki = 七海 千秋
 Kuzuryu Fuyuhiko = 九头龙 冬彦
 Kuzuryuu Fuyuhiko = 九头龙 冬彦
+Fuyu：冬彦
 Pekoyama Peko = 边古山 佩子
 Koizumi Mahiru = 小泉 真昼
 Saionji Hiyoko = 西园寺 日寄子
@@ -100,6 +101,7 @@ Taeko Yasuhiro：安广多惠子
 Taeko：多惠子
 Enoshima Junko = 江之岛 盾子
 Ikusaba Mukuro = 战刃 骸
+Muku：骸
 Murkuro：骸
 Monokuma：黑白熊
 Monobear：黑白熊
