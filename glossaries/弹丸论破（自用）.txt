@@ -280,6 +280,7 @@ Aikido Master：合气道家
 Yakuza：黑道
 Team Manager：经理
 Biker Gang Leader：暴走族
+Breeder：饲育委员
 
 // 超高校级的才能
 Ultimate Talent：超高校级的才能
