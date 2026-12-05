@@ -254,6 +254,7 @@ Jum-P：Jum-P
 Maga-Z：Maga-Z
 Cham-P：Cham-P
 Four Dark Devas of Destruction：破坏神暗黑四天王
+captor：绑架者
 atua：阿图亚
 leader：领袖
 kiyo：是清
