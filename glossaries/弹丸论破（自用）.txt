@@ -7,11 +7,6 @@
 Sonia Nevermind = 索尼娅·内瓦麦
 sonia：索尼娅
 Kaz：和一
-Strawberry House：草莓之家 
-Strawberry Tower：草莓塔
-Grape Tower：葡萄塔
-Grape House：葡萄之家 
-Final Dead Room：绝命终结室
 Daily Life：日常篇
 Deadly Life：非日常篇
 FTE：自由时间事件
@@ -238,6 +233,11 @@ Bullet Time Battle：子弹时间对决
 Electronic Student Handbook：电子学生手册
 Electronic Handbook：电子手册
 E-handbook：电子手册
+Strawberry House：草莓之家 
+Strawberry Tower：草莓塔
+Grape Tower：葡萄塔
+Grape House：葡萄之家 
+Final Dead Room：绝命终结室
 Warriors of Hope：希望战士
 Towa City：塔和市
 Big Mac：苗木
