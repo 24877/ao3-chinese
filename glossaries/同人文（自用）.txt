@@ -1,4 +1,4 @@
-版本号：1.0.4
+版本号：1.0.5
 维护者：你
 更新时间：2026-11-19
 
@@ -8,9 +8,9 @@ Yagami Light = 夜神 月
 Ayanokouji Kiyotaka = 绫小路 清隆 
 Luigi = 路易吉
 Mario = 马里奥
-Peter Griffin = 彼得·格里芬
+Peter Griffin = 皮特·格里芬
 Brian Griffin = 布莱恩·格里芬
-Hatsune Miku = 初音未来
+Hatsune Miku：初音未来
 Hatsune = 初音
 Miku = 初音
 PaRappa Rappa = 帕拉帕·拉帕
