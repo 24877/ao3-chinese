@@ -316,6 +316,7 @@ Ultimate Princess：超高校级的公主
 Ultimate Cook：超高校级的厨师
 Ultimate Chef：超高校级的厨师
 Ultimate Imposter：超高校级的欺诈师
+Ultimate Impostor：超高校级的欺诈师
 Ultimate Animator：超高校级的动画制作人
 
 Ultimate Pianist：超高校级的钢琴师
