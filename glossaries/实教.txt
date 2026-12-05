@@ -1,4 +1,4 @@
-版本号：1.1.21
+版本号：1.1.22
 维护者：你
 更新时间：2026-11-18
 
@@ -151,6 +151,8 @@ You-Zitsu：实教
 Ayanokouji Kiyotaka = 绫小路 清隆
 Ayanokoji Kiyotaka = 绫小路 清隆
 Sakayanagi Chairman = 坂柳 理事长
+koji：绫小路
+kouji：绫小路
 Kiyopon：小清隆
 Advanced Nurturing High School = 高度育成高中
 Tokyo Metropolitan Advanced Nurturing High School = 东京都高度育成高中
