@@ -1,4 +1,4 @@
-版本号：1.2.21
+版本号：1.2.22
 维护者：你
 更新时间：2026-11-15
 
@@ -38,6 +38,7 @@ Nanami Chaiki = 七海 千秋
 Kuzuryu Fuyuhiko = 九头龙 冬彦
 Kuzuryuu Fuyuhiko = 九头龙 冬彦
 Fuyu：冬彦
+Kuzuryu Clan：九头龙组
 Pekoyama Peko = 边古山 佩子
 Koizumi Mahiru = 小泉 真昼
 Saionji Hiyoko = 西园寺 日寄子
