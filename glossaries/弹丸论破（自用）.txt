@@ -148,7 +148,8 @@ Izayoi Sohnosuke = 十六夜 惣之助
 Munakata Kyosuke = 宗方 京助
 Kyosuke：京助
 Bandai Daisaku = 万代 大作
-Great Gozu：格雷特 戈兹
+Great Gozu：格雷特·戈兹
+Gozu：戈兹
 Kirigiri Fuhito = 雾切 不比等
 
 // 外传 绝对绝望少女
