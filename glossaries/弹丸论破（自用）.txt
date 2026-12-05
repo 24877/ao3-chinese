@@ -185,6 +185,9 @@ Ultimate：超高校级
 "Hope’s Peak"：希望之峰
 "Hope's Peak Academy"：希望之峰学园
 "Hope’s Peak Academy"：希望之峰学园
+Class 77：第77期生
+Class 78：第78期生
+Class 79：第79期生
 Remnants of Despair：绝望残党
 Future Foundation：未来机关
 Motivation Video：动机影片
@@ -243,7 +246,7 @@ Towa City：塔和市
 Big Mac：苗木
 Bic Mac：苗木
 Cheerio：千寻 
-Junkuro：盾子（战刃骸饰）
+Junkuro：盾子（骸饰）
 Monopad：黑白熊平板
 Monophone：黑白熊手机
 San-D：San-D
