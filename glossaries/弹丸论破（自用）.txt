@@ -1,4 +1,4 @@
-版本号：1.2.20
+版本号：1.2.21
 维护者：你
 更新时间：2026-11-15
 
@@ -12,6 +12,9 @@ Strawberry Tower：草莓塔
 Grape Tower：葡萄塔
 Grape House：葡萄之家 
 Final Dead Room：绝命终结室
+Daily Life：日常篇
+Deadly Life：非日常篇
+FTE：自由时间事件
 you Ultimates：你们这些超高校级
 
 通用词条
@@ -27,6 +30,9 @@ Komaeda Nagito = 狛枝 凪斗
 Komeda：狛枝
 Naito：凪斗
 Komahina：狛日
+Komaegi：狛苗
+Kamuegi：神苗
+Hinaegi：日苗
 Nanami Chiaki = 七海 千秋
 Nanami Chaiki = 七海 千秋
 Kuzuryu Fuyuhiko = 九头龙 冬彦
