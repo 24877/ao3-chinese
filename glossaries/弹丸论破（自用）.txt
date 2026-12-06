@@ -1,4 +1,4 @@
-版本号：1.2.26
+版本号：1.2.27
 维护者：你
 更新时间：2026-11-15
 
@@ -10,6 +10,8 @@ Kaz：和一
 Daily Life：日常篇
 Deadly Life：非日常篇
 FTE：自由时间事件
+SHSL：超高校级
+Super High School Level：超高校级
 you Ultimates：你们这些超高校级
 
 通用词条
@@ -93,6 +95,7 @@ Alter Ego：Alter Ego
 Yamada Hifumi = 山田 一二三
 Hagakure Yasuhiro = 叶隐 康比吕
 Celestia Ludenberg = 塞蕾丝缇雅·罗登贝克
+Celestia Lundenberg = 塞蕾丝缇雅·罗登贝克
 Celeste Ludenberg：塞蕾丝缇雅·罗登贝克
 Queen of Lies：谎言女王
 Celes = 塞蕾丝
@@ -102,10 +105,12 @@ Taeko Yasuhiro：安广多惠子
 Taeko：多惠子
 Enoshima Junko = 江之岛 盾子
 Ikusaba Mukuro = 战刃 骸
+Iksuaba Mukuro = 战刃 骸
 Muku：骸
 Murkuro：骸
 Monokuma：黑白熊
 Monobear：黑白熊
+Monobeast：黑白兽
 
 // V3 角色
 Akamatsu Kaede = 赤松 枫
@@ -208,6 +213,7 @@ Mastermind：黑幕
 Jabberwock Island：贾巴沃克岛
 Jabberwock：贾巴沃克
 Jabberwok：贾巴沃克
+Novoselic：诺瓦塞利克
 Funhouse：惊奇屋
 Monokuma Rock：黑白熊岩
 New World Program：新世界程序
