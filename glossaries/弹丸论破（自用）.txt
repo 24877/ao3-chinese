@@ -1,4 +1,4 @@
-版本号：1.2.24
+版本号：1.2.25
 维护者：你
 更新时间：2026-11-15
 
@@ -29,6 +29,7 @@ Komahina：狛日
 Komaegi：狛苗
 Kamuegi：神苗
 Hinaegi：日苗
+Kamukoma：神狛
 Nanami Chiaki = 七海 千秋
 Nanami Chaiki = 七海 千秋
 Kuzuryu Fuyuhiko = 九头龙 冬彦
@@ -63,12 +64,14 @@ Chou Koukou Kyuu no Sagishi = 超高校级的欺诈师
 Naegi Makoto = 苗木 诚
 Naegi Komaru = 苗木 困
 Naegg：苗木
+Naeggo：苗木
 Naeggles：苗木
 Kirigiri Kyoko = 雾切 响子
 Kirigiri Kyouko = 雾切 响子
 Kirgiri：雾切
 Kiri：雾切
 Naegiri：苗雾
+Kiriegi：雾苗
 Maizono Sayaka = 舞园 沙耶香
 Kuwata Leon = 桑田 怜恩
 Togami Byakuya = 十神 白夜
@@ -142,6 +145,7 @@ Gekkogahara Miaya = 月光原 美彩
 Izayoi Sonosuke = 十六夜 惣之助
 Izayoi Sohnosuke = 十六夜 惣之助
 Munakata Kyosuke = 宗方 京助
+Munukata：宗方
 Kyosuke：京助
 Bandai Daisaku = 万代 大作
 Great Gozu：格雷特·戈兹
