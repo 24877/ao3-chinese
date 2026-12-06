@@ -1,4 +1,4 @@
-版本号：1.0.7
+版本号：1.0.8
 维护者：你
 更新时间：2026-11-16
 
@@ -206,6 +206,7 @@ Sencha：煎茶
 Ramune：弹珠汽水
 
 通用词条
+Itadori Yuji = 虎杖 悠仁
 Mei Mei：冥冥
 Mei：冥冥
 Ieiri Shoko = 家入 硝子
@@ -269,7 +270,6 @@ cursed spirit：咒灵
 sorcerer killer：术师杀手
 plasma vessel：星浆体
 window：窗
-grade：等级
 mission：任务
 death painting：咒胎九相图
 veil：帐
@@ -281,7 +281,4 @@ transfigured human：改造人
 suspended animation：假死
 disaster curse：灾祸咒灵
 old era sorcerer：古术师
-rule：规则
-point：点数
-colony：泳池
-game master：游戏管理员
+
