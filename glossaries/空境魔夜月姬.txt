@@ -1,4 +1,4 @@
-版本号：1.0.6
+版本号：1.0.7
 维护者：你
 更新时间：2026-10-28
 
@@ -6,7 +6,6 @@
 // —— 空之境界 ——
 Ryougi Shiki = 两仪 式
 Kokutou Mikiya = 黑桐 干也
-Mikiya = 干也
 Kokutou Azaka = 黑桐 鲜花
 Kurogiri Satsuki = 玄雾 皋月
 Oji Misaya = 黄路 美沙夜
@@ -40,6 +39,7 @@ Seo Akira = 濑尾 晶
 Nanaya Shiki = 七夜 志贵
 
 通用词条
+Kokutou Mikiya = 黑桐 干也
 Aozaki Aoko = 苍崎 青子
 Kuonji Alice = 久远寺 有珠
 Shizuki Soujuurou = 静希 草十郎
