@@ -130,6 +130,8 @@ Mage：魔术师
 Mages：魔术师
 Magus：魔术师
 Magi：魔术师
+female Servant：女从者
+female Assassin：女暗杀者
 Holy Grail：圣杯
 Holy Grail War：圣杯战争
 Greater Grail：大圣杯
