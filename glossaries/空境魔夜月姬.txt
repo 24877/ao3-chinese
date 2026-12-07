@@ -1,4 +1,4 @@
-版本号：1.0.8
+版本号：1.0.9
 维护者：你
 更新时间：2026-10-28
 
@@ -23,6 +23,7 @@ Noel = 诺艾尔
 Aozaki Aoko = 苍崎 青子
 Kuonji Alice = 久远寺 有珠
 Shizuki Soujuurou = 静希 草十郎
+Suzuki Soujyuro = 静希 草十郎
 Kumanari Kinroku = 久万梨 金鹿
 Aozaki Touko = 苍崎 橙子
 
@@ -41,11 +42,17 @@ Nanaya Shiki = 七夜 志贵
 通用词条
 Kokutou Mikiya = 黑桐 干也
 Mikiya = 干也
+Shizuki Soujuurou = 静希 草十郎
+Suzuki Soujyuro = 静希 草十郎
 Aozaki Aoko = 苍崎 青子
 Kuonji Alice = 久远寺 有珠
-Shizuki Soujuurou = 静希 草十郎
 Aozaki Touko = 苍崎 橙子
+Tohno Akiha = 远野 秋叶
 // 世界观与设定
+Miss Blue：蓝色小姐
+Blue Magician：青之魔法使
+Magic Blue：魔法·青
+Witch：魔女
 Magician：魔法使
 Magecraft：魔术
 True Ancestor：真祖
