@@ -1,4 +1,4 @@
-版本号：1.0.10
+版本号：1.0.11
 维护者：你
 更新时间：2026-10-23
 
@@ -123,6 +123,13 @@ Berserker: Berserker
 // ===== 通用词条：不区分大小写，设定概念 =====
 通用词条
 Fujimaru Ritsuka = 藤丸 立香
+Gudao = 咕哒夫
+Gudako = 咕哒子
+Guda = 咕哒
+Mage：魔术师
+Mages：魔术师
+Magus：魔术师
+Magi：魔术师
 Holy Grail：圣杯
 Holy Grail War：圣杯战争
 Greater Grail：大圣杯
