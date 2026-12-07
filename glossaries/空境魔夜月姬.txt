@@ -1,4 +1,4 @@
-版本号：1.0.7
+版本号：1.0.8
 维护者：你
 更新时间：2026-10-28
 
@@ -40,6 +40,7 @@ Nanaya Shiki = 七夜 志贵
 
 通用词条
 Kokutou Mikiya = 黑桐 干也
+Mikiya = 干也
 Aozaki Aoko = 苍崎 青子
 Kuonji Alice = 久远寺 有珠
 Shizuki Soujuurou = 静希 草十郎
