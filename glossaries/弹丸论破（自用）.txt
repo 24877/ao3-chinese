@@ -1,4 +1,4 @@
-版本号：1.2.29
+版本号：1.2.30
 维护者：你
 更新时间：2026-11-15
 
@@ -33,6 +33,7 @@ Komaegi：狛苗
 Kamuegi：神苗
 Hinaegi：日苗
 Hinazumi：日泉
+Hinabuki：日澪
 Hinamiki：日罪
 Kamukoma：神狛
 Nanami Chiaki = 七海 千秋
