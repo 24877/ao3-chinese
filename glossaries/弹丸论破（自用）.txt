@@ -1,4 +1,4 @@
-版本号：1.2.31
+版本号：1.2.32
 维护者：你
 更新时间：2026-11-15
 
@@ -27,6 +27,7 @@ Kamuhina：神座-日向
 Kamunata：神座-日向
 Komaeda Nagito = 狛枝 凪斗
 Komeda：狛枝
+Komada：狛枝
 Naito：凪斗
 Komahina：狛日
 Komaegi：狛苗
