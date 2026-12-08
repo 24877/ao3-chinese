@@ -6,7 +6,6 @@
 // 此区域区分大小写，用于翻译人名等专有名词
 Sonia Nevermind = 索尼娅·内瓦麦
 sonia：索尼娅
-Kaz：和一
 Daily Life：日常篇
 Deadly Life：非日常篇
 FTE：自由时间事件
@@ -48,6 +47,7 @@ Nidai Nekomaru = 二大 猫丸
 Owari Akane = 终里 赤音
 Soda Kazuichi = 左右田 和一
 Souda Kazuichi = 左右田 和一
+Kaz：和一
 Tanaka Gundham = 田中 眼蛇梦
 Tanaka Gundam = 田中 眼蛇梦
 Ghundam：眼蛇梦
