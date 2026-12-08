@@ -1,4 +1,4 @@
-版本号：1.2.28
+版本号：1.2.29
 维护者：你
 更新时间：2026-11-15
 
@@ -78,6 +78,7 @@ Naegiri：苗雾
 Kiriegi：雾苗
 NaeCeles：苗塞
 Naekusaba：苗骸
+NaeJunko：苗盾
 Ishimondo：石纹
 Maizono Sayaka = 舞园 沙耶香
 Kuwata Leon = 桑田 怜恩
