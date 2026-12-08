@@ -1,4 +1,4 @@
-版本号：1.0.11
+版本号：1.0.12
 维护者：你
 更新时间：2026-10-23
 
@@ -36,6 +36,10 @@ Luviagelita Edelfelt = 露维亚格丽塔·艾德费尔特
 Luvia Edelfelt = 露维亚·艾德费尔特
 Flat Escardos = 弗拉特·埃斯卡尔德斯
 Kischur Zelretch Schweinorg = 基修亚·泽尔里奇·施威因古
+Leysritt = 莉洁莉特
+Liz = 莉兹
+Sella = 塞拉
+Iri：爱丽
 
 // —— 从者 / 英灵（FSN/FZ）——
 Artoria Pendragon = 阿尔托莉雅·潘德拉贡
@@ -169,6 +173,7 @@ Einzbern：爱因兹贝伦
 Tohsaka：远坂
 Matou：间桐
 Three Founding Families：御三家
+Dress of Heaven：天之衣
 Fuyuki City：冬木市
 Chaldea：迦勒底
 Chaldea Security Organization：迦勒底安全保障机构
