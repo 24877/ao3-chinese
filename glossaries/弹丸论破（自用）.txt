@@ -74,6 +74,7 @@ Naegi Komaru = 苗木 困
 Naegg：苗木
 Naeggo：苗木
 Naeggles：苗木
+Toukomaru：困冬
 Kirigiri Kyoko = 雾切 响子
 Kirigiri Kyouko = 雾切 响子
 Kirgiri：雾切
