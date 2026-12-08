@@ -79,6 +79,7 @@ Kiri：雾切
 Naegiri：苗雾
 Kiriegi：雾苗
 NaeCeles：苗塞
+Naezono：苗舞
 Naekusaba：苗骸
 NaeJunko：苗盾
 Ishimondo：石纹
