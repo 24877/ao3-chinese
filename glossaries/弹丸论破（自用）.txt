@@ -1,4 +1,4 @@
-版本号：1.2.30
+版本号：1.2.31
 维护者：你
 更新时间：2026-11-15
 
@@ -207,6 +207,7 @@ Ultimate：超高校级
 Class 77：第77期生
 Class 78：第78期生
 Class 79：第79期生
+Canon：原作
 Remnants of Despair：绝望残党
 Future Foundation：未来机关
 Motivation Video：动机影片
