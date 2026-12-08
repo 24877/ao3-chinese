@@ -1,4 +1,4 @@
-版本号：1.2.27
+版本号：1.2.28
 维护者：你
 更新时间：2026-11-15
 
@@ -19,6 +19,7 @@ you Ultimates：你们这些超高校级
 // 2代 角色
 Hinata Hajime = 日向 创
 Hajimeme：创酱
+Hinami：日七
 Kamukura Izuru = 神座 出流
 Kamakura Izuru = 神座 出流
 Kamu：神座
@@ -75,6 +76,9 @@ Kirgiri：雾切
 Kiri：雾切
 Naegiri：苗雾
 Kiriegi：雾苗
+NaeCeles：苗塞
+Naekusaba：苗骸
+Ishimondo：石纹
 Maizono Sayaka = 舞园 沙耶香
 Kuwata Leon = 桑田 怜恩
 Togami Byakuya = 十神 白夜
