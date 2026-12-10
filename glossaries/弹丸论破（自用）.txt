@@ -1,4 +1,4 @@
-版本号：1.2.32
+版本号：1.2.33
 维护者：你
 更新时间：2026-11-15
 
@@ -74,6 +74,7 @@ Naegi Komaru = 苗木 困
 Naegg：苗木
 Naeggo：苗木
 Naeggles：苗木
+Tokomaru：困冬
 Toukomaru：困冬
 Kirigiri Kyoko = 雾切 响子
 Kirigiri Kyouko = 雾切 响子
