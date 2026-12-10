@@ -1,4 +1,4 @@
-版本号：1.2.9
+版本号：1.2.10
 维护者：你
 更新时间：2026-11-16
 
@@ -243,6 +243,7 @@ Potato Girl：白薯女
 Sweet Potato Girl：芋头女
 Declaration of War：宣战公告
 Titan：巨人
+Titans：巨人
 ODM gear：立体机动装置
 Vertical Maneuvering Equipment：立体机动装置
 Omni-Directional Mobility Gear：立体机动装置
@@ -289,6 +290,7 @@ Scout Regiment：调查兵团
 Scout Legion：调查兵团
 Recon Corps：调查兵团
 Commander Erwin：埃尔文团长
+Commander Erwin Smith：埃尔文·史密斯团长 
 Survey Corps commander：调查兵团团长
 Military Police Brigade：宪兵团
 Military Police：宪兵团
