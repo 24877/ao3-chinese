@@ -1,4 +1,4 @@
-版本号：1.0.1
+版本号：1.0.2
 维护者：你
 更新时间：2026-11-18
 
@@ -130,12 +130,15 @@ Leodero：列奥德罗
 Mandated Punisher：代罚者
 Church of the Lord of the Storms：风暴教会
 Machinery Hivemind：机械之心
+God of Steam and Machinery：蒸汽与机械之神
+God of Craftsmanship：工匠之神
 God of Knowledge and Wisdom：知识与智慧之神
-Herabergen：赫拉伯格
+Herabergen：赫拉伯根
 Church of Knowledge：知识教会
 Eternal Blazing Sun：永恒烈阳
 Aucuses：奥赛库斯
 Earth Mother：大地母神
+God of Combat：战神
 Ancient Sun God：远古太阳神
 True Creator：真实造物主
 Aurora Order：极光会
@@ -158,7 +161,6 @@ Church：教会
 Jenna：简娜
 Franca：芙兰卡
 
-Arrodes：阿罗德斯
 Tinder：火种
 Staff of Stars：星之杖
 Star Staff：星之杖
@@ -204,6 +206,17 @@ Dreamweaver：织梦人
 Discerner：洞察者
 Author：作家
 Visionary：空想家
+
+Savant：通识者
+Archaeologist：考古学家
+Appraiser：鉴定师
+Machinery Specialist：机械专家
+Astronomer：天文学家
+Alchemist：炼金术士
+Arcane Scholar：奥秘学者
+Knowledge Magister：知识导师
+Illuminator：文明启蒙者
+Paragon：完美者
 
 Lawyer：律师
 Barbarian：野蛮人
@@ -384,7 +397,6 @@ Aurora Order：极光会
 Demoness Sect：魔女教派
 Primordial Demoness：原初魔女
 
-//途径
 Sefirah Castle：源堡
 pathway：途径
 Seer：占卜家
