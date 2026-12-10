@@ -1,4 +1,4 @@
-版本号：1.0.0
+版本号：1.0.1
 维护者：你
 更新时间：2026-11-18
 
@@ -62,6 +62,43 @@ Mr. Clown：小丑天使
 Backlund：贝克兰德
 Pinster：平斯特
 Bӧklund：伯克伦德
+Maury Macht = 莫里·马赫特
+Hazel Macht = 海柔尔·马赫特
+Riana Macht = 莉亚娜·马赫特
+Williams：威廉姆斯
+Holmes：福尔摩斯
+Rosago：罗萨戈
+Trissy = 特莉丝
+Kohler = 老科勒
+Old Kohler：老科勒
+Liv = 丽芙
+Freya = 弗莱娅
+Daisy = 黛西
+Patrick Jason = 帕特里克·杰森
+Devil Dog：恶魔犬
+Twilight Hermit Order：黄昏隐士会
+Maric = 马里奇
+Rose School of Thought：玫瑰学派
+Temperance Faction：节制派
+Indulgence Faction：纵欲派
+Bravehearts Bar：勇敢者酒吧
+Viscount Glaint：格莱林特子爵
+Glaint = 格莱林特
+MI9：军情九处 
+Bellotto Street：贝洛托街
+Iron Gate Street：铁门街
+East Borough：东区
+West Borough：西区
+Minsk Street：明斯克街
+15 Minsk Street：明斯克街15号
+Cherwood Borough：乔伍德区
+Mr. A：A先生
+Oracle：神使
+Creeping Hunger：蠕动的饥饿
+Prince Edessak Augustus：埃德萨克·奥古斯都王子
+Edessak Augustus = 埃德萨克·奥古斯都
+George Augustus III：乔治三世·奥古斯都
+William Sikes = 威廉·赛克斯
 
 //海上
 Danitz Dubois = 达尼兹·迪瓦布
@@ -72,29 +109,22 @@ Admiral of Blood：血之上将
 Senor：塞尼奥尔
 Bayam：拜亚姆
 
-//亚当相关
 Amon：阿蒙
 Adam：亚当
 Medici：梅迪奇
 Zaratul：查拉图
-
-//第二纪
 Antigonus：安提哥努斯
 Half-Fool：半个愚者
-
-// 真神、组织与势力
-//黑夜
 Evernight Goddess：黑夜女神
 Shadow Heavens：深黯天国
 Amanises：阿曼尼西斯
 Nighthawks：值夜者
 Red Glove：红手套
+Church of Evernight Goddess：黑夜女神教会
 Church of the Evernight Goddess：黑夜女神教会
 Church of Evernight：黑夜教会
 Evernight church：黑夜教堂
-
-//其他真神与势力
- Celestial Worthy：天尊
+Celestial Worthy：天尊
 Lord of the Storms：风暴之主
 Leodero：列奥德罗
 Mandated Punisher：代罚者
@@ -106,7 +136,7 @@ Church of Knowledge：知识教会
 Eternal Blazing Sun：永恒烈阳
 Aucuses：奥赛库斯
 Earth Mother：大地母神
- Ancient Sun God：远古太阳神
+Ancient Sun God：远古太阳神
 True Creator：真实造物主
 Aurora Order：极光会
 Hidden Sage：隐匿贤者
@@ -116,45 +146,203 @@ Psychic Research Society：灵知会
 Chained God：被缚之神
 Mother Tree of Desire：欲望母树
 Son of Chaos：混沌之子
-
-//其他势力
 Pallez Zoroast=帕列斯·索罗斯亚德
 Abraham：亚伯拉罕
 Zaratul：查拉图
 Secret Order：密修会
 Life School of Thought：生命学派
 official Beyonders：官方非凡者
+Church：教会
 
 //宿环
 Jenna：简娜
 Franca：芙兰卡
 
-//源质特性封印物
 Arrodes：阿罗德斯
 Tinder：火种
 Staff of Stars：星之杖
 Star Staff：星之杖
-
-//途径
-Wraith：怨魂
-
-//其他-地理
 soli：苏勒
 Southville：南威尔
 Balam：拜朗
 Bansy：班西
- Forsaken Land of the Gods：神弃之地
-
-//其他-历史
+Forsaken Land of the Gods：神弃之地
 War of Four Emperors：四皇之战
 Sanguine：血族
-
-//其他-通用
 Blessed：眷者
 Luck Enhancement Ritual：转运仪式
 
+Seer：占卜家
+Clown：小丑
+Magician：魔术师
+Faceless：无面人
+Marionettist：秘偶大师
+Bizarro Sorcerer：诡法师
+Scholar of Yore：古代学者
+Miracle Invoker：奇迹师
+Attendant of Mysteries：诡秘侍者
+The Fool：愚者
+
+Arbiter：仲裁人
+Sheriff：治安官
+Interrogator：审讯者
+Judge：法官
+Discipline Paladin：惩戒骑士
+Imperative Mage：律令法师
+Chaos Hunter：混乱猎手
+Balancer：平衡者
+Hand of Order：秩序之手
+Justiciar：审判者
+
+Spectator：观众
+Telepathist：读心者
+Psychiatrist：心理医生
+Hypnotist：催眠师
+Dreamwalker：梦境行者
+Manipulator：操纵师
+Dreamweaver：织梦人
+Discerner：洞察者
+Author：作家
+Visionary：空想家
+
+Lawyer：律师
+Barbarian：野蛮人
+Briber：贿赂者
+Baron of Corruption：腐化男爵
+Mentor of Disorder：混乱导师
+Earl of the Fallen：堕落伯爵
+Frenzied Mage：狂乱法师
+Duke of Entropy：熵之公爵
+Prince of Abolition：弑序亲王
+Black Emperor：黑皇帝
+
+Sailor：水手
+Folk of Rage：暴怒之民
+Seafarer：航海家
+Wind-blessed：风眷者
+Ocean Songster：海洋歌者
+Cataclysmic Interrer：灾难主祭
+Sea King：海王
+Calamity：天灾
+Thunder God：雷神
+Tyrant：暴君
+Storm Lord：风暴之主
+
+Bard：歌颂者
+Light Supplicant：祈光人
+Solar High Priest：太阳神官
+Notary：公证人
+Priest of Light：光之祭司
+Unshadowed：无暗者
+Justice Mentor：正义导师
+Lightseeker：逐光者
+White Angel：纯白天使
+Sun：太阳
+
+Undertaker：收尸人
+Gravedigger：掘墓人
+Medium：通灵者
+Necromancer：死灵导师
+Gatekeeper：看门人
+Undying：不死者
+Ferryman：摆渡人
+Death Consul：死亡执政官
+Pale Emperor：苍白皇帝
+
+Secrets Supplicant：秘祈人
+Listener：倾听者
+Shadow Ascetic：隐修士
+Rose Bishop：蔷薇主教
+Shepherd：牧羊人
+Black Knight：黑骑士
+Trinity Templar：三首圣堂
+Profane Presbyter：秽语长老
+Dark Angel：暗天使
+Hanged Man：倒吊人
+
+Sleepless：不眠者
+Midnight Poet：午夜诗人
+Nightmare：梦魇
+Soul Assurer：安魂师
+Spirit Warlock：灵巫
+Nightwatcher：守夜人
+Horror Bishop：恐惧主教
+Servant of Concealment：隐秘之仆
+Knight of Misfortune：厄难骑士
+Darkness：黑暗
+River of Eternal Darkness：永暗之河
+
+Apprentice：学徒
+Trickmaster：戏法大师
+Astrologer：占星人
+Scribe：记录官
+Traveler：旅行家
+Secrets Sorcerer：秘法师
+Wanderer：漫游者
+Planeswalker：旅法师
+Key of Stars：星之匙
+Door：门
+
+Assassin：刺客
+Instigator：教唆者
+Witch：女巫
+Pleasure：欢愉
+Affliction：痛苦
+Despair：绝望
+Unaging：不老
+Catastrophe：灾难
+Apocalypse：末日
+Demoness：魔女
+
+Hunter：猎人
+Provoker：挑衅者
+Pyromaniac：纵火家
+Conspirer：阴谋家
+Reaper：收割者
+Iron-blooded Knight：铁血骑士
+War Bishop：战争主教
+Weather Warlock：天气术士
+Conqueror：征服者
+Red Priest：红祭司
+Ruler of War：战争之神
+War God：战争之神
+
+Marauder：偷盗者
+Swindler：诈骗师
+Cryptologist：解密学者
+Prometheus：盗火人
+Dream Stealer：窃梦家
+Parasite：寄生者
+Mentor of Deceit：欺瞒导师
+Trojan Horse of Destiny：命运木马
+Worm of Time：时之虫
+Error：错误
+
+Criminal：罪犯
+Unwinged Angel：折翼天使
+Serial Killer：连环杀手
+Devil：恶魔
+Desire Apostle：欲望使徒
+Demon：魔鬼
+Blatherer：呓语者
+Bloody Archduke：鲜血大公
+Filthy Monarch：污秽君王
+Abyss：深渊
+
+Prisoner：囚犯
+Lunatic：疯子
+Werewolf：狼人
+Zombie：活尸
+Wraith：怨魂
+Puppet：木偶
+Disciple of Silence：沉默门徒
+Ancient Bane：古代邪物
+Abomination：神孽
+Chained：被缚者
+
 通用词条
 Sequence：序列
+High Sequence：高序列
 beyonder：非凡者
 potion：魔药
 ritual：仪式
@@ -163,8 +351,15 @@ spirit world：灵界
 astral world：星界
 mysticism：神秘学
 outer deity：外神
-sealed artifact：封印物
-artifact：封印物
+Roselle Diaries：罗塞尔日记
+Sealed Artifact：封印物
+Artifact：封印物
+Grade 0 Sealed Artifact：0级封印物
+Grade 1 Sealed Artifact：1级封印物
+Grade 2 Sealed Artifact：2级封印物
+Grade 3 Sealed Artifact：3级封印物
+The Quill of Alzuhod：阿勒苏霍德之笔
+Alzuhod：阿勒苏霍德
 characteristic：特性
 madness：失控
 anchor：锚
@@ -181,33 +376,23 @@ Acting Method：扮演法
 Spiritual Worm：灵之虫
 angel of concealment：隐秘天使
 concealed：隐秘
-The fool：愚者
 Honorific Name：尊名
 Card of Blasphemy：亵渎之牌
-
-//真神
+Aurora Order：极光会
+Demoness Sect：魔女教派
 Primordial Demoness：原初魔女
 
 //途径
 Sefirah Castle：源堡
 pathway：途径
 Seer：占卜家
-Faceless：无面人
-Marionettist：密偶大师
-Bizarro Sorcerer：诡法师
-Miracle Invoker：奇迹师
-Spectator：观众
-Sailor：水手
-Sleepless：不眠者
 Apothecary：药师
-Demoness：魔女
-Pyromaniac：纵火家
-Worm of Time ：时之虫
-Tyrant：暴君
 Corpse Collector：收尸人
 Undying：不死者
 Planter：耕种者
 Lightseeker：逐光者
+Demoness：魔女
+Worm of Time：时之虫
 
 //尊名
 "The Fool that doesn't belong to this era"：不属于这个时代的愚者
