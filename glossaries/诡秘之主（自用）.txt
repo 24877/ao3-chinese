@@ -423,6 +423,7 @@ Abomination：神孽
 Chained：被缚者
 
 通用词条
+Lord of the Mysteries：诡秘之主
 Sequence：序列
 High Sequence：高序列
 Sequence 5：序列5
