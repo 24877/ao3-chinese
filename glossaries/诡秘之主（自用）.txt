@@ -252,6 +252,72 @@ Lightseeker：逐光者
 White Angel：纯白天使
 Sun：太阳
 
+Warrior：战士
+Fighter：格斗家
+Weapon Master：武器大师
+Dawn Knight：黎明骑士
+Protector：守护者
+Demon Hunter：猎魔者
+Silver Knight：银骑士
+Glorious：荣耀者
+Hand of God：神明之手
+Titan：黄昏巨人
+
+Apothecary：药师
+Beast Tamer：驯兽师
+Vampire：吸血鬼
+Potions Professor：魔药教授
+Scarlet Scholar：深红学者
+Shaman King：巫王
+High Summoner：召唤大师
+Life-Giver：创生者
+Beauty Goddess：美神
+Moon：月亮
+
+Secrets Supplicant：窥秘人
+Fighting Scholar：格斗学者
+Wizard：巫师
+Scroll Professor：卷轴教授
+Astrologer：星象师
+Mysticism Master：神秘学家
+Prophet Master：预言大师
+Sage：贤者
+Knowledge Emperor：知识皇帝
+Hermit：隐者
+
+Reader：阅读者
+Reasoning Trainee：推理学员
+Detective：侦探
+Polymath：博学者
+Mysticism Tutor：秘术导师
+Prophet：预言家
+Discerner：洞悉者
+Cherubim：智天使
+All-Knowing Eye：全知之眼
+Tower：白塔
+
+Cultivator：耕种者
+Healer：医师
+Harvest Priest：丰收祭司
+Biologist：生物学家
+Druid：德鲁伊
+Ancient Alchemist：古代炼金师
+Pallbearer：抬棺人
+Barren Matriarch：荒芜主母
+Nature Walker：自然行者
+Mother：母亲
+
+Monster：怪物
+Machine：机器
+Lucky：幸运者
+Calamity Priest：灾祸教士
+Winner：赢家
+Doom Mage：厄运法师
+Chaos Walker：混乱行者
+Prophet：先知
+Mercury Snake：水银之蛇
+Wheel of Fortune：命运之轮
+
 Undertaker：收尸人
 Gravedigger：掘墓人
 Medium：通灵者
