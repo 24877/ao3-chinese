@@ -68,6 +68,7 @@ Riana Macht = 莉亚娜·马赫特
 Williams：威廉姆斯
 Holmes：福尔摩斯
 Rosago：罗萨戈
+Leppard = 雷帕德
 Trissy = 特莉丝
 Kohler = 老科勒
 Old Kohler：老科勒
