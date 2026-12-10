@@ -243,7 +243,7 @@ Debate Scrum：分组辩论
 Scrum Debate：分组辩论
 Scrum Debates：分组辩论
 Execution：处刑
-Memory Light：记忆灯
+Memory Light：回忆灯
 Flashback Light：回忆灯
 Virtual World：虚拟世界
 Gofer Project：方舟计划
@@ -265,7 +265,8 @@ Strawberry Tower：草莓塔
 Grape Tower：葡萄塔
 Grape House：葡萄之家 
 Final Dead Room：绝命终结室
-Warriors of Hope：希望战士
+Ultimate Weapon：终极武器
+Warriors of Hope：希望的战士
 Towa City：塔和市
 Big Mac：苗木
 Bic Mac：苗木
