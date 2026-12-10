@@ -343,6 +343,8 @@ Chained：被缚者
 通用词条
 Sequence：序列
 High Sequence：高序列
+Sequence 5：序列5
+Sequence 6：序列6
 beyonder：非凡者
 potion：魔药
 ritual：仪式
