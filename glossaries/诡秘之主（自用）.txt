@@ -100,6 +100,8 @@ Prince Edessak Augustus：埃德萨克·奥古斯都王子
 Edessak Augustus = 埃德萨克·奥古斯都
 George Augustus III：乔治三世·奥古斯都
 William Sikes = 威廉·赛克斯
+Pacheco Dwayne = 帕切科·道恩 
+Framis Cage = 弗朗米斯·凯奇
 
 //海上
 Danitz Dubois = 达尼兹·迪瓦布
