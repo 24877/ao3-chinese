@@ -1,4 +1,4 @@
-版本号：1.0.12
+版本号：1.0.13
 维护者：你
 更新时间：2026-11-18
 
@@ -487,6 +487,7 @@ Abomination：神孽
 Chained：被缚者
 
 通用词条
+Lotm：诡秘之主
 Lord of the Mysteries：诡秘之主
 Loen：鲁恩
 Backlund：贝克兰德
