@@ -1,4 +1,4 @@
-版本号：1.0.5
+版本号：1.0.6
 维护者：你
 更新时间：2026-11-18
 
@@ -65,7 +65,8 @@ Bakerland Jean Madan = 贝克郎·让·马丹
 Jason Beria = 杰森·贝利亚
 
 //贝克兰德
-Bernadette：贝尔纳黛
+Roselle Gustav = 罗塞尔·古斯塔夫
+Bernadette Gustav = 贝尔纳黛·古斯塔夫
 Hvin Rambis = 赫温·兰比斯
 Will Auceptin = 威尔·昂赛汀
 Jurgen Cooper = 于尔根·库珀
@@ -123,9 +124,7 @@ William Sikes = 威廉·赛克斯
 Pacheco Dwayne = 帕切科·道恩 
 Framis Cage = 弗朗米斯·凯奇
 
-//海上
 Danitz Dubois = 达尼兹·迪瓦布
-Roselle Gustav = 罗塞尔·古斯塔夫
 Kalvetua：卡维图瓦
  Amyrius Rieveldt = 艾弥留斯·利维特
 Admiral of Blood：血之上将
@@ -518,7 +517,7 @@ Grade 2 Sealed Artifact：2级封印物
 Grade 3 Sealed Artifact：3级封印物
 The Quill of Alzuhod：阿勒苏霍德之笔
 Alzuhod：阿勒苏霍德
-characteristic：特性
+Characteristic：特性
 madness：失控
 anchor：锚
 projection：投影
@@ -529,7 +528,6 @@ marionette：秘偶
 ascend：晋升
 adorer：眷者
 pendulum：灵摆
-characteristic：特性
 Acting Method：扮演法
 Spiritual Worm：灵之虫
 angel of concealment：隐秘天使
