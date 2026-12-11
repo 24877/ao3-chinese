@@ -106,7 +106,6 @@ Utravsky：乌特拉夫斯基
 Arrodes：阿罗德斯
 Sharron：莎伦
 Reinette Tinekerr = 蕾妮特·缇尼科尔
-Mr. Clown：小丑天使
 Backlund：贝克兰德
 Pinster：平斯特
 Bӧklund：伯克伦德
@@ -168,6 +167,12 @@ Ian Wright = 伊恩·赖特
 Madame Sharron：莎伦女士
 Red Angel：红天使
 Angel of Time：时天使
+Frye = 弗莱
+Angel of Imagination：空想天使
+The Creator：造物主
+Grisha Adam = 格里沙·亚当
+Psychology Alchemists：心理炼金会
+Rose Redemption：救赎蔷薇
 
 Danitz Dubois = 达尼兹·迪瓦布
 Kalvetua：卡维图瓦
