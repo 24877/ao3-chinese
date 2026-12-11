@@ -4,6 +4,7 @@
 
 词条
 Lord of the Mysteries：诡秘之主
+Mysteries：诡秘
 // 塔罗会
 Tarot Club：塔罗会
 Klein Moretti = 克莱恩·莫雷蒂
