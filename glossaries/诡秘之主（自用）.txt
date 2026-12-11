@@ -93,6 +93,7 @@ Anderson Hood = 安德森·胡德
 Kenley White：科恩黎·怀特
 Frank Lee = 弗兰克·李 
 Salinger Eggers = 萨林格尔·艾格斯
+Dorian Gray Abraham = 多里安·格雷·亚伯拉罕
 
 //贝克兰德
 Roselle Gustav = 罗塞尔·古斯塔夫
@@ -724,8 +725,6 @@ Dominator of the Spirit World：灵界支配者
 Moon City：月城
 Underworld Emperor：冥皇
 God of the Dead：亡灵之神
-
-Dorian Gray Abraham = 多里安·格雷·亚伯拉罕
 
 Evernight Goddess：黑夜女神
 Church of Evernight Goddess：黑夜女神教会
