@@ -180,6 +180,8 @@ Hidden Sage：隐匿贤者
 Moses Ascetic Order：摩斯苦修会
 Lady Despair：绝望女士
 Psychic Research Society：灵知会
+Theosophy Order：灵知会
+Order of Theosophy：灵知会
 Chained God：被缚之神
 Son of Chaos：混沌之子
 Pallez Zoroast=帕列斯·索罗斯亚德
