@@ -1,4 +1,4 @@
-版本号：1.0.14
+版本号：1.0.15
 维护者：你
 更新时间：2026-11-18
 
@@ -700,6 +700,7 @@ Historical Projections：历史投影
 Historical Void Projection：历史投影
 Historical Projection Clone：历史投影
 Fog of History：历史迷雾
+Apocalypse：神战
 
 Evernight Goddess：黑夜女神
 Church of Evernight Goddess：黑夜女神教会
@@ -719,7 +720,7 @@ Church of Knowledge：知识教会
 Eternal Blazing Sun：永恒烈阳
 Aucuses：奥赛库斯
 Earth Mother：大地母神
-Amanises：阿曼尼西斯
+Amanises：阿曼妮西斯
 Leodero：列奥德罗
 God of Combat：战神
 Ancient Sun God：远古太阳神
@@ -752,3 +753,12 @@ The Clairvoyant Monster：预知未来的怪物
 The Calamity that Spreads Misfortune：传播厄难的灾祸
 The Witnesses of all Fates in Backlund：贝克兰德所有命运的见证者
 The Keeper of Chaos and Madness：混乱与疯狂的看守
+Lady of Crimson：绯红之主
+Mother of Concealment：隐秘之母
+Empress of Misfortune and Horror：厄难与恐惧的女皇
+Mistress of Repose and Silence：安眠和寂静的领主
+The Evernight Goddess stands higher than the cosmos and more eternal than eternity：比星空更崇高，比永恒更久远的黑夜女神
+Eternal Darkness：永恒之暗
+Singularity of All：万物奇点
+Space-Time-in-One：时空归一者
+Goddess of Misfortune：厄运女神
