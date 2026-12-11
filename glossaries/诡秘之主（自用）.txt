@@ -1,4 +1,4 @@
-版本号：1.0.9
+版本号：1.0.10
 维护者：你
 更新时间：2026-11-18
 
@@ -14,6 +14,7 @@ Gherman Sparrow = 格尔曼·斯帕罗
 Mr. World = 世界先生
 Sherlock Moriarty = 夏洛克·莫里亚蒂
 Dwayne Dantes = 道恩·唐泰斯
+Dwayne Dantès = 道恩·唐泰斯
 Leonard Mitchell = 伦纳德·米切尔
 The Star：星星
 Audrey Hall = 奥黛丽·霍尔
@@ -611,13 +612,18 @@ Sefirah：源质
 Sefirah Castle：源堡
 pathway：途径
 Seer：占卜家
-Apothecary：药师
 Corpse Collector：收尸人
-Undying：不死者
 Planter：耕种者
-Lightseeker：逐光者
 Demoness：魔女
 Worm of Time：时之虫
+Utopia：乌托邦
+God Almighty：原初上帝
+The Omnipotent and Omniscient：全知全能者
+Lord of the Astral World：星界之主
+Chaos Sea：混沌海
+Original Creator：最初造物主
+Pillar：支柱
+Blasphemy Slate：亵渎石板
 
 Evernight Goddess：黑夜女神
 Church of Evernight Goddess：黑夜女神教会
