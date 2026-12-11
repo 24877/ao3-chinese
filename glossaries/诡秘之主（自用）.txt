@@ -114,6 +114,8 @@ Williams：威廉姆斯
 Holmes：福尔摩斯
 Rosago：罗萨戈
 Leppard = 雷帕德
+Susie = 苏茜
+Tris = 特里斯
 Trissy Cheek = 特莉丝·奇克
 Kohler = 老科勒
 Old Kohler：老科勒
@@ -153,7 +155,6 @@ Senor = 塞尼奥尔
 Hal Constantin = 哈尔·康斯坦丁
 Edwina Edwards = 艾德雯娜·爱德华兹
 Bratov Ivan = 布拉托夫·伊万
-Trissy = 特蕾茜
 
 Danitz Dubois = 达尼兹·迪瓦布
 Kalvetua：卡维图瓦
