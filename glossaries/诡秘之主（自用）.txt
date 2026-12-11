@@ -6,6 +6,7 @@
 Lord of the Mysteries：诡秘之主
 Lord of Mysteries：诡秘之主
 Mysteries：诡秘
+Evernight：黑夜
 // 塔罗会
 Tarot Club：塔罗会
 Klein Moretti = 克莱恩·莫雷蒂
