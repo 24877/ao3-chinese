@@ -1,4 +1,4 @@
-版本号：1.0.15
+版本号：1.0.16
 维护者：你
 更新时间：2026-11-18
 
@@ -89,6 +89,10 @@ Nois = 诺斯
 Andariel = 安德雷拉德
 Beria = 贝利亚
 Tracy = 特蕾茜
+Anderson Hood = 安德森·胡德 
+Kenley White：科恩黎·怀特
+Frank Lee = 弗兰克·李 
+Salinger Eggers = 萨林格尔·艾格斯
 
 //贝克兰德
 Roselle Gustav = 罗塞尔·古斯塔夫
@@ -645,7 +649,7 @@ Fog Sea：雾海
 La Cha Island：拉查岛
 Open Sesame：芝麻开门
 Loenese：鲁恩语
-Feysac：弗萨克语
+Feysac：弗萨克
 Intisian：因蒂斯语
 Feynapotter：费内波特语
 Lenburg：伦堡语
@@ -672,7 +676,6 @@ Second Epoch：第二纪
 Fog Barrier：灰雾屏障
 Gray Fog Barrier：灰雾屏障
 Western Continent：西大陆
-Celestial Worthy of Heaven and Earth for Blessings：福生玄黄天尊
 Authority：权柄
 Symbolism：象征
 Extraordinary Trait：非凡特性
@@ -701,6 +704,28 @@ Historical Void Projection：历史投影
 Historical Projection Clone：历史投影
 Fog of History：历史迷雾
 Apocalypse：神战
+Strongest Hunter of the Fog Sea：迷雾海最强猎人
+Divine Kingdom：神国
+Tenebrous Heaven：深黯天国
+Tinder：火种
+COI：宿命之环
+Circle of Inevitability：宿命之环
+Fallen Creator：堕落造物主
+Primordial One：原初上帝
+The Celestial Worthy of Heaven and Earth：天尊
+Celestial Worthy of Heaven and Earth for Blessings：福生玄黄天尊
+Immortal Lord of Heaven and Earth for Blessings：福生玄黄仙尊
+Sky Lord of Heaven and Earth for Blessings：福生玄黄天君
+Exalted Thearch of Heaven and Earth for Blessings：福生玄黄上帝
+King of Space-Time：时空之王
+Beacon of Destiny：命运道标
+Embodiment of Sefirah Castle：源堡化身
+Dominator of the Spirit World：灵界支配者
+Moon City：月城
+Underworld Emperor：冥皇
+God of the Dead：亡灵之神
+
+Dorian Gray Abraham = 多里安·格雷·亚伯拉罕
 
 Evernight Goddess：黑夜女神
 Church of Evernight Goddess：黑夜女神教会
@@ -762,3 +787,6 @@ Eternal Darkness：永恒之暗
 Singularity of All：万物奇点
 Space-Time-in-One：时空归一者
 Goddess of Misfortune：厄运女神
+The Essence of Death：死亡的本质
+Lord of the Dead：亡者的君主
+Final Home to all Living-beings：所有生灵最后的归宿
