@@ -1,4 +1,4 @@
-版本号：1.0.4
+版本号：1.0.5
 维护者：你
 更新时间：2026-11-18
 
@@ -7,9 +7,10 @@ Lord of the Mysteries：诡秘之主
 // 塔罗会
 Tarot Club：塔罗会
 Klein Moretti = 克莱恩·莫雷蒂
-Zhou Mingrui = 周明瑞
+Zhou Mingrui = 周 明瑞
 Fool：愚者
 Gehrman Sparrow = 格尔曼·斯帕罗
+Mr. World = 世界先生
 Sherlock Moriarty = 夏洛克·莫里亚蒂
 Dwayne Dantes = 道恩·唐泰斯
 Leonard Mitchell = 伦纳德·米切尔
@@ -20,6 +21,7 @@ Alger Wilson = 阿尔杰·威尔逊
 Derrick Berg = 戴里克·伯格
 Fors Wall = 佛尔思·沃尔
 Xio Derecha = 休·迪尔查
+Judgement = 审判
 Cattleya：嘉德丽雅
 Emlyn White = 埃姆林·怀特
 Mr.Luna：月亮先生
@@ -30,8 +32,10 @@ Dunn Smith = 邓恩·史密斯
 Azik Eggers = 阿兹克·艾格斯
 Melissa Moretti = 梅丽莎·莫雷蒂
 Benson Moretti = 班森·莫雷蒂
+Crestet Cesimir = 克雷斯泰·塞西玛
+Soest = 索斯特
+Daly Simone = 戴莉·西蒙妮
 Naya：娜娅
-Daly：戴莉
 Kenley：科恩黎
 Royale：洛耀
 Rozanne：罗珊
@@ -40,18 +44,35 @@ Lanevus：兰尔乌斯
 Selena：赛琳娜
 Megose：梅高欧丝
 Qilangos：齐林格斯
+Neil = 老尼尔
+Old Neil：老尼尔
 Tingen：廷根
 Blackthorn：黑荆棘
 Loen：鲁恩
 Desi Pie：迪西馅饼
 Daisy Bay：迪西海湾
 Khoy University：霍伊大学
+Count Hall：霍尔伯爵
+Caitlyn Hall = 凯特琳·霍尔
+Alfred Hall = 阿尔弗雷德·霍尔
+Isengard Stanton = 艾辛格·斯坦顿
+Eye of Wisdom：智慧之眼
+Kaspars Kalinin = 卡斯帕斯·卡利宁
+Qonas Kilgor = 丘纳斯·科尔格
+Count：伯爵
+Celt = 塞尔特
+Bakerland Jean Madan = 贝克郎·让·马丹
+Jason Beria = 杰森·贝利亚
 
 //贝克兰德
 Bernadette：贝尔纳黛
 Hvin Rambis = 赫温·兰比斯
 Will Auceptin = 威尔·昂赛汀
 Jurgen Cooper = 于尔根·库珀
+Charles Gustav = 夏尔·古斯塔夫
+Bonvoy Gustav = 博诺瓦·古斯塔夫
+Matilda Abel = 玛蒂尔达·阿贝尔
+Sauron Einhorn Medici = 索伦·艾因霍恩·梅迪奇
 Glaint：格莱林特
 Arianna：阿里安娜
 Sanguine：血族
@@ -84,7 +105,6 @@ Temperance Faction：节制派
 Indulgence Faction：纵欲派
 Bravehearts Bar：勇敢者酒吧
 Viscount Glaint：格莱林特子爵
-Glaint = 格莱林特
 MI9：军情九处 
 Bellotto Street：贝洛托街
 Iron Gate Street：铁门街
@@ -176,6 +196,12 @@ War of Four Emperors：四皇之战
 Sanguine：血族
 Blessed：眷者
 Luck Enhancement Ritual：转运仪式
+Chief：首席
+
+Disciplinary Paladin：惩戒骑士
+Dark Emperor：黑皇帝
+Spirit Guide：通灵者
+Count of the Fallen：堕落伯爵
 
 Seer：占卜家
 Clown：小丑
@@ -424,11 +450,57 @@ Chained：被缚者
 
 通用词条
 Lord of the Mysteries：诡秘之主
+Loen：鲁恩
+Backlund：贝克兰德
 Sequence：序列
 High Sequence：高序列
-Sequence 5：序列5
-Sequence 6：序列6
+low-level Beyonders：低序列非凡者
+City of Silver：白银城 
+Intis：因蒂斯
+Intis Republic：因蒂斯共和国
+Mystical Item：神奇物品
+Extraordinary Item：非凡物品
+Talisman：符咒
+Charm：护身符
+Potion：药剂
+Extraordinary Weapon：非凡武器
+Nois = 诺斯
+Andariel = 安德雷拉德
+Beria = 贝利亚
+Blood Sanctify Sect：拜血教
+Dark Side of the Universe：宇宙暗面
+Nighthawk：值夜者
+Flesh Puppet：血肉傀儡
+Captain Dunn Smith：邓恩·史密斯队长
+Sequence 9：序列9
 Sequence 8：序列8
+Sequence 7：序列7
+Sequence 6：序列6
+Sequence 5：序列5
+Sequence 4：序列4
+Sequence 3：序列3
+Sequence 2：序列2
+Sequence 1：序列1
+Sequence 0：序列0
+Sequence 6 and 5：序列6和序列5
+Low-Sequence：低序列
+Mid-Sequence：中序列
+High-Sequence：高序列
+Demigod：半神
+Saint：圣者
+Angel：天使
+Archangel：大天使
+King of Angels：天使之王
+Great Old One：旧日
+Zmanger Gang：兹曼格党
+Meursault = 默尔索
+Eloquence：雄辩
+Sacrificial Ritual：献祭仪式
+Roselle's diaries：罗塞尔日记
+Emperor Roselle：罗塞尔大帝
+Rampager：失控者
+Zorlund Street：佐特兰街
+Flaming Jump：火焰跳跃
 beyonder：非凡者
 potion：魔药
 ritual：仪式
