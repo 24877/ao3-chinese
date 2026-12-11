@@ -80,6 +80,9 @@ Bethel Abraham = 伯特利·亚伯拉罕
 Meursault = 默尔索
 Eloquence：雄辩
 Capim = 卡皮姆
+Nois = 诺斯
+Andariel = 安德雷拉德
+Beria = 贝利亚
 
 //贝克兰德
 Roselle Gustav = 罗塞尔·古斯塔夫
@@ -470,9 +473,6 @@ Talisman：符咒
 Charm：护身符
 Potion：药剂
 Extraordinary Weapon：非凡武器
-Nois = 诺斯
-Andariel = 安德雷拉德
-Beria = 贝利亚
 Blood Sanctify Sect：拜血教
 Dark Side of the Universe：宇宙暗面
 Nighthawk：值夜者
@@ -610,6 +610,11 @@ Fog Barrier：灰雾屏障
 Gray Fog Barrier：灰雾屏障
 Western Continent：西大陆
 Celestial Worthy of Heaven and Earth for Blessings：福生玄黄天尊
+Authority：权柄
+Symbolism：象征
+Extraordinary Trait：非凡特性
+Accommodation：容纳
+Sefirot：源质
 Sefirah：源质
 Sefirah Castle：源堡
 pathway：途径
