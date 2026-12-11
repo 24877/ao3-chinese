@@ -640,6 +640,12 @@ Chaos Sea：混沌海
 Original Creator：最初造物主
 Pillar：支柱
 Blasphemy Slate：亵渎石板
+Daffodil Street：水仙花街
+Historical Projection：历史投影
+Historical Projections：历史投影
+Historical Void Projection：历史投影
+Historical Projection Clone：历史投影
+Fog of History：历史迷雾
 
 Evernight Goddess：黑夜女神
 Church of Evernight Goddess：黑夜女神教会
