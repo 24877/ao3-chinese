@@ -1,4 +1,4 @@
-版本号：1.0.13
+版本号：1.0.14
 维护者：你
 更新时间：2026-11-18
 
@@ -88,6 +88,7 @@ Capim = 卡皮姆
 Nois = 诺斯
 Andariel = 安德雷拉德
 Beria = 贝利亚
+Tracy = 特蕾茜
 
 //贝克兰德
 Roselle Gustav = 罗塞尔·古斯塔夫
@@ -626,7 +627,7 @@ Admiral Blood：血之上将
 Vice Admiral Deep Sea：深海中将
 Vice Admiral Iceberg：冰山中将
 Vice Admiral Twilight：黄昏中将
-Vice Admiral Plague：疾病中将
+Vice Admiral of Ailment：疾病中将
 Vice Admiral Hurricane：飓风中将 
 Vice Admiral Qilangos：齐林格斯中将
 Pirate General：海盗将军
