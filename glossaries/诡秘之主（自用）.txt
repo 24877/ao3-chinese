@@ -531,6 +531,7 @@ projection：投影
 incarnation：化身
 true god：真神
 half god：半神
+Uniqueness：唯一性
 marionette：秘偶
 ascend：晋升
 adorer：眷者
