@@ -1,4 +1,4 @@
-版本号：1.0.8
+版本号：1.0.9
 维护者：你
 更新时间：2026-11-18
 
@@ -57,6 +57,7 @@ Desi Pie：迪西馅饼
 Daisy Bay：迪西海湾
 Khoy University：霍伊大学
 Count Hall：霍尔伯爵
+Earl Hall：霍尔伯爵
 Caitlyn Hall = 凯特琳·霍尔
 Alfred Hall = 阿尔弗雷德·霍尔
 Isengard Stanton = 艾辛格·斯坦顿
@@ -160,39 +161,16 @@ Medici：梅迪奇
 Zaratul：查拉图
 Antigonus：安提哥努斯
 Half-Fool：半个愚者
-Evernight Goddess：黑夜女神
 Shadow Heavens：深黯天国
-Amanises：阿曼尼西斯
 Nighthawks：值夜者
 Red Glove：红手套
-Church of Evernight Goddess：黑夜女神教会
-Church of the Evernight Goddess：黑夜女神教会
-Church of Evernight：黑夜教会
-Evernight church：黑夜教堂
-Celestial Worthy：天尊
-Lord of the Storms：风暴之主
-Leodero：列奥德罗
 Mandated Punisher：代罚者
-Church of the Lord of the Storms：风暴教会
-Machinery Hivemind：机械之心
-God of Steam and Machinery：蒸汽与机械之神
-God of Craftsmanship：工匠之神
-God of Knowledge and Wisdom：知识与智慧之神
-Herabergen：赫拉伯根
-Church of Knowledge：知识教会
-Eternal Blazing Sun：永恒烈阳
-Aucuses：奥赛库斯
-Earth Mother：大地母神
-God of Combat：战神
-Ancient Sun God：远古太阳神
-True Creator：真实造物主
 Aurora Order：极光会
 Hidden Sage：隐匿贤者
 Moses Ascetic Order：摩斯苦修会
 Lady Despair：绝望女士
 Psychic Research Society：灵知会
 Chained God：被缚之神
-Mother Tree of Desire：欲望母树
 Son of Chaos：混沌之子
 Pallez Zoroast=帕列斯·索罗斯亚德
 Abraham：亚伯拉罕
@@ -640,6 +618,30 @@ Planter：耕种者
 Lightseeker：逐光者
 Demoness：魔女
 Worm of Time：时之虫
+
+Evernight Goddess：黑夜女神
+Church of Evernight Goddess：黑夜女神教会
+Church of the Evernight Goddess：黑夜女神教会
+Church of Evernight：黑夜教会
+Evernight Church：黑夜教会
+Celestial Worthy：天尊
+Lord of the Storms：风暴之主
+Church of the Lord of the Storms：风暴教会
+Machinery Hivemind：机械之心
+God of Steam and Machinery：蒸汽与机械之神
+God of Craftsmanship：工匠之神
+God of Knowledge and Wisdom：知识与智慧之神
+Herabergen：赫拉伯根
+Church of Knowledge：知识教会
+Eternal Blazing Sun：永恒烈阳
+Aucuses：奥赛库斯
+Earth Mother：大地母神
+Amanises：阿曼尼西斯
+Leodero：列奥德罗
+God of Combat：战神
+Ancient Sun God：远古太阳神
+True Creator：真实造物主
+Mother Tree of Desire：欲望母树
 
 //尊名
 The Fool that does not belong to this Era：不属于这个时代的愚者
