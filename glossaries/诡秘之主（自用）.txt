@@ -1,4 +1,4 @@
-版本号：1.0.6
+版本号：1.0.7
 维护者：你
 更新时间：2026-11-18
 
@@ -495,7 +495,7 @@ Zmanger Gang：兹曼格党
 Meursault = 默尔索
 Eloquence：雄辩
 Sacrificial Ritual：献祭仪式
-Roselle's diaries：罗塞尔日记
+"Roselle's diaries"：罗塞尔日记
 Emperor Roselle：罗塞尔大帝
 Rampager：失控者
 Zorlund Street：佐特兰街
@@ -551,6 +551,8 @@ Worm of Time：时之虫
 
 //尊名
 The Fool that does not belong to this Era：不属于这个时代的愚者
+"The Fool that doesn't belong to this era"：不属于这个时代的愚者
+The Mysterious Ruler above the gray fog：灰雾上的神秘主宰
 The Mysterious Ruler above the Grey Fog：灰雾上的神秘主宰
 The King of Yellow and Black who wields Good Luck：执掌好运的黄黑之王
 Blessed of the sea and spirit world：大海与灵界的眷者
