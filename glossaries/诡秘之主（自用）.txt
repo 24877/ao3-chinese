@@ -19,7 +19,7 @@ Sherlock Moriarty = 夏洛克·莫里亚蒂
 Dwayne Dantes = 道恩·唐泰斯
 Dwayne Dantès = 道恩·唐泰斯
 Merlin Hermes = 梅林·赫尔墨斯
-Wandering Magician = 流浪魔术师
+Wandering Magician：流浪魔术师
 Leonard Mitchell = 伦纳德·米切尔
 The Star：星星
 Audrey Hall = 奥黛丽·霍尔
