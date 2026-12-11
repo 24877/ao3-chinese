@@ -159,6 +159,15 @@ Senor = 塞尼奥尔
 Hal Constantin = 哈尔·康斯坦丁
 Edwina Edwards = 艾德雯娜·爱德华兹
 Bratov Ivan = 布拉托夫·伊万
+Steve = 史蒂夫
+Tyre = 泰尔
+Klarman = 卡拉曼
+Scarlet Lunar Corona：深红月冕
+Botis：布提斯
+Ian Wright = 伊恩·赖特
+Madame Sharron：莎伦女士
+Red Angel：红天使
+Angel of Time：时天使
 
 Danitz Dubois = 达尼兹·迪瓦布
 Kalvetua：卡维图瓦
@@ -507,7 +516,6 @@ Mid-Sequence：中序列
 High-Sequence：高序列
 Demigod：半神
 Saint：圣者
-Angel：天使
 Archangel：大天使
 King of Angels：天使之王
 Great Old One：旧日
@@ -699,3 +707,6 @@ Key to all Mysterious Worlds：所有神秘世界的钥匙
 Keepers of the Sefirah Castle：源堡看守者
 Hunters in the Historical Void：历史空隙中的猎人
 Hounds of Fulgrim：福根之犬
+Clock-Hand that Tampers with Time：拨弄时光的指针
+Shadow that Roams across Fate：遨游命运的影子
+Embodiment of Deceit and Trickery：欺诈与恶作剧的化身
