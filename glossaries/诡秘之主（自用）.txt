@@ -1,4 +1,4 @@
-版本号：1.0.11
+版本号：1.0.12
 维护者：你
 更新时间：2026-11-18
 
@@ -173,6 +173,8 @@ The Creator：造物主
 Grisha Adam = 格里沙·亚当
 Psychology Alchemists：心理炼金会
 Rose Redemption：救赎蔷薇
+Evil God：邪神
+Ancient God：古神
 
 Danitz Dubois = 达尼兹·迪瓦布
 Kalvetua：卡维图瓦
