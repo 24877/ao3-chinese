@@ -21,11 +21,13 @@ Justice：正义
 Alger Wilson = 阿尔杰·威尔逊
 Derrick Berg = 戴里克·伯格
 Darrick：戴里克
-Fors Wall = 佛尔思·沃尔
+Fors Wall：佛尔思·沃尔
+Fors：佛尔思
 Xio Derecha = 休·迪尔查
 Judgment = 审判
 Cattleya：嘉德丽雅
-Emlyn White = 埃姆林·怀特
+Emlyn White：埃姆林·怀特
+Emlyn：埃姆林
 Mr.Luna：月亮先生
 Mr.Moon：月亮先生
 
