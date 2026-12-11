@@ -532,6 +532,12 @@ incarnation：化身
 true god：真神
 half god：半神
 Uniqueness：唯一性
+High-Level Concealed Entities：高位隐秘存在
+High-Level Hidden Entities：高位隐秘存在
+Concealed Entities：隐秘存在
+Hidden Entities：隐秘存在
+Above the Sequence：序列之上
+Hidden Organization：隐秘组织
 marionette：秘偶
 ascend：晋升
 adorer：眷者
