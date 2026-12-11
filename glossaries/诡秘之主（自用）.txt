@@ -175,6 +175,33 @@ Psychology Alchemists：心理炼金会
 Rose Redemption：救赎蔷薇
 Evil God：邪神
 Ancient God：古神
+Alista Tudor = 亚利斯塔·图铎
+Blood Emperor = 血皇帝
+Tudor Empire：图铎帝国
+Tudor-Trunsoest United Empire：图铎—特伦索斯特联合帝国
+War of the Four Emperors：四皇之战
+Trunsoest = 特伦索斯特
+Night Emperor：夜皇
+Salinger = 萨林格尔
+Yuggs Stiano = 尤格斯·斯蒂亚诺
+Lilith = 莉莉丝
+Badheil = 巴德海尔
+Auernia = 奥尔尼娅
+Blood Moon Queen：血月女王
+Will Auceptin = 威尔·昂赛汀
+Will Ceres = 威尔·克瑞斯
+Aaron Ceres = 艾伦·克瑞斯
+Wilma Gladys = 维尔玛·葛莱蒂斯
+Snake of Mercury：水银之蛇
+Angel of Mercury：水银天使
+Die of Probability：概率之骰
+Fate Council：命运议会
+Ouroboros = 乌洛琉斯
+Church of the Fool：愚者教会
+Paper Crane：千纸鹤
+Farbauti = 法布提
+Devil Monarch：恶魔君王
+Solomon = 所罗门
 
 Danitz Dubois = 达尼兹·迪瓦布
 Kalvetua：卡维图瓦
@@ -719,3 +746,8 @@ Hounds of Fulgrim：福根之犬
 Clock-Hand that Tampers with Time：拨弄时光的指针
 Shadow that Roams across Fate：遨游命运的影子
 Embodiment of Deceit and Trickery：欺诈与恶作剧的化身
+The Embodiment of Luck：幸运的化身
+The Clairvoyant Monster：预知未来的怪物
+The Calamity that Spreads Misfortune：传播厄难的灾祸
+The Witnesses of all Fates in Backlund：贝克兰德所有命运的见证者
+The Keeper of Chaos and Madness：混乱与疯狂的看守
