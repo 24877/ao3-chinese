@@ -1,4 +1,4 @@
-版本号：1.0.7
+版本号：1.0.8
 维护者：你
 更新时间：2026-11-18
 
@@ -10,6 +10,7 @@ Klein Moretti = 克莱恩·莫雷蒂
 Zhou Mingrui = 周 明瑞
 Fool：愚者
 Gehrman Sparrow = 格尔曼·斯帕罗
+Gherman Sparrow = 格尔曼·斯帕罗
 Mr. World = 世界先生
 Sherlock Moriarty = 夏洛克·莫里亚蒂
 Dwayne Dantes = 道恩·唐泰斯
@@ -19,9 +20,10 @@ Audrey Hall = 奥黛丽·霍尔
 Justice：正义
 Alger Wilson = 阿尔杰·威尔逊
 Derrick Berg = 戴里克·伯格
+Darrick：戴里克
 Fors Wall = 佛尔思·沃尔
 Xio Derecha = 休·迪尔查
-Judgement = 审判
+Judgment = 审判
 Cattleya：嘉德丽雅
 Emlyn White = 埃姆林·怀特
 Mr.Luna：月亮先生
@@ -63,6 +65,17 @@ Count：伯爵
 Celt = 塞尔特
 Bakerland Jean Madan = 贝克郎·让·马丹
 Jason Beria = 杰森·贝利亚
+Nast Solomon = 纳斯特·所罗门
+Agalito = 阿加里图
+Barros Hopkins = 巴洛斯·霍普金斯
+Grimm = 格林
+William = 威廉
+Poli = 波利
+Edwards = 爱德华兹
+Bethel Abraham = 伯特利·亚伯拉罕
+Meursault = 默尔索
+Eloquence：雄辩
+Capim = 卡皮姆
 
 //贝克兰德
 Roselle Gustav = 罗塞尔·古斯塔夫
@@ -91,7 +104,7 @@ Williams：威廉姆斯
 Holmes：福尔摩斯
 Rosago：罗萨戈
 Leppard = 雷帕德
-Trissy = 特莉丝
+Trissy Cheek = 特莉丝·奇克
 Kohler = 老科勒
 Old Kohler：老科勒
 Liv = 丽芙
@@ -123,6 +136,14 @@ George Augustus III：乔治三世·奥古斯都
 William Sikes = 威廉·赛克斯
 Pacheco Dwayne = 帕切科·道恩 
 Framis Cage = 弗朗米斯·凯奇
+Kance Leerhsen = 坎斯·莱尔森
+Colin Iliad = 科林·伊利亚特
+Lutwidge = 路德维尔
+Senor = 塞尼奥尔
+Hal Constantin = 哈尔·康斯坦丁
+Edwina Edwards = 艾德雯娜·爱德华兹
+Bratov Ivan = 布拉托夫·伊万
+Trissy = 特蕾茜
 
 Danitz Dubois = 达尼兹·迪瓦布
 Kalvetua：卡维图瓦
@@ -201,6 +222,8 @@ Disciplinary Paladin：惩戒骑士
 Dark Emperor：黑皇帝
 Spirit Guide：通灵者
 Count of the Fallen：堕落伯爵
+Dawn Paladin：黎明骑士
+Secrets Suppliant：秘祈人
 
 Seer：占卜家
 Clown：小丑
@@ -400,6 +423,9 @@ Unaging：不老
 Catastrophe：灾难
 Apocalypse：末日
 Demoness：魔女
+Demoness of Pleasure：欢愉魔女
+Demoness of Affliction：痛苦魔女
+Demoness of Despair：绝望魔女
 
 Hunter：猎人
 Provoker：挑衅者
@@ -491,9 +517,8 @@ Angel：天使
 Archangel：大天使
 King of Angels：天使之王
 Great Old One：旧日
+Zmanger：兹曼格
 Zmanger Gang：兹曼格党
-Meursault = 默尔索
-Eloquence：雄辩
 Sacrificial Ritual：献祭仪式
 "Roselle's diaries"：罗塞尔日记
 Emperor Roselle：罗塞尔大帝
@@ -537,7 +562,71 @@ Card of Blasphemy：亵渎之牌
 Aurora Order：极光会
 Demoness Sect：魔女教派
 Primordial Demoness：原初魔女
-
+My Lord：我主
+Worms of Stars：星之虫
+Worms of Spirit：灵之虫
+Worms of Time：时之虫 
+Mythical Creature Form：神话生物形态
+Spiritual Intuition：灵性直觉
+God：神
+Chief Colin：科林首席
+Six-Member Council：六人议事团
+Formula：配方
+Main Ingredients：主材料
+Supplementary Ingredients：辅助材料
+Ritual Steps：仪式步骤
+Admiral Hell：地狱上将
+Admiral Star：星之上将
+Admiral Blood：血之上将
+Vice Admiral Deep Sea：深海中将
+Vice Admiral Iceberg：冰山中将
+Vice Admiral Twilight：黄昏中将
+Vice Admiral Plague：疾病中将
+Vice Admiral Hurricane：飓风中将 
+Vice Admiral Qilangos：齐林格斯中将
+Pirate General：海盗将军
+Four Kings and Seven Generals：四王七将
+Black Tulip：黑色郁金香号
+Flesh of Tree：血肉之树号
+Golden Dream：黄金梦想号
+Black Death：黑死号
+King of the Five Seas：五海之王
+Queen Mystic：神秘女王
+King of Immortality：不死之王
+King of the Black Throne：黑座之王
+Emerald City：翡翠城
+Fog Sea：雾海
+La Cha Island：拉查岛
+Open Sesame：芝麻开门
+Loenese：鲁恩语
+Feysac：弗萨克语
+Intisian：因蒂斯语
+Feynapotter：费内波特语
+Lenburg：伦堡语
+Dutanese：都坦语
+Highlander：高地语
+Ancient Feysac：古弗萨克语
+Jotun：巨人语
+Dragonese：巨龙语
+Elvish：精灵语
+Devil Language：恶魔语
+Ancient Hermes：古赫密斯语
+Hermes：赫密斯语
+Black King：黑王号
+Four Horsemen：天启四骑士
+Primitive Island：原始岛
+Black Emperor Mausoleum：黑皇帝陵墓
+Invisible Servant：无形仆役
+Great Mother of Depravity：堕落母神
+Primordial Moon：原始月亮
+Historical Void：历史空隙
+Gray Fog：灰雾
+Second Epoch：第二纪
+Fog Barrier：灰雾屏障
+Gray Fog Barrier：灰雾屏障
+Western Continent：西大陆
+Celestial Worthy of Heaven and Earth for Blessings：福生玄黄天尊
+Sefirah：源质
 Sefirah Castle：源堡
 pathway：途径
 Seer：占卜家
@@ -552,6 +641,7 @@ Worm of Time：时之虫
 //尊名
 The Fool that does not belong to this Era：不属于这个时代的愚者
 "The Fool that doesn't belong to this era"：不属于这个时代的愚者
+"The Fool that doesn’t belong to this era"：不属于这个时代的愚者
 The Mysterious Ruler above the gray fog：灰雾上的神秘主宰
 The Mysterious Ruler above the Grey Fog：灰雾上的神秘主宰
 The King of Yellow and Black who wields Good Luck：执掌好运的黄黑之王
@@ -560,3 +650,9 @@ Guardian of the Rorsted Archipelago：罗思德群岛的守护者
 Ruler of the Undersea Creatures：海底生物的支配者
 Master of Tsunamis and Storms：海啸与暴风的掌控者
 The Great Kalvetua：伟大的卡维图瓦
+Great Door of All Doors：伟大的万门之门
+Guide of Endless Cosmos：无尽星空的领路者
+Key to all Mysterious Worlds：所有神秘世界的钥匙
+Keepers of the Sefirah Castle：源堡看守者
+Hunters in the Historical Void：历史空隙中的猎人
+Hounds of Fulgrim：福根之犬
