@@ -523,6 +523,7 @@ Zmanger：兹曼格
 Zmanger Gang：兹曼格党
 Sacrificial Ritual：献祭仪式
 "Roselle's diaries"：罗塞尔日记
+"Roselle's diary"：罗塞尔日记
 Emperor Roselle：罗塞尔大帝
 Rampager：失控者
 Zorlund Street：佐特兰街
