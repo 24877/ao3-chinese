@@ -117,6 +117,7 @@ Leppard = 雷帕德
 Susie = 苏茜
 Tris = 特里斯
 Trissy Cheek = 特莉丝·奇克
+Sharon = 雪伦
 Kohler = 老科勒
 Old Kohler：老科勒
 Liv = 丽芙
