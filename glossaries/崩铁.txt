@@ -1,4 +1,4 @@
-版本号：1.0.1
+版本号：1.0.2
 维护者：你
 更新时间：2026-11-26
 
@@ -15,6 +15,7 @@ Himeko：姬子
 Welt Yang = 瓦尔特·杨
 Pom-Pom：帕姆
 Sunday：星期日
+Express：列车
 
 //黑塔空间站
 Herta：黑塔
@@ -203,9 +204,54 @@ Trickery：诡计
 Coin of Whimsy：翻飞之币
 Zagreus：扎格列斯
 
+//星神
+Akivili：阿基维利
+Nanook：纳努克
+Qlipoth：克里铂
+Lan：岚
+Nous：博识尊
+Aha：阿哈
+Elation：欢愉
+Fuli：浮黎
+HooH：互
+IX：IX
+Yaoshi：药师
+Xipe：希佩
+Idrila：伊德莉拉
+Tayzzyronth：塔伊兹育罗斯
+Mythus：迷思
+Oroboros：奥博洛斯
+Terminus：末王
+Ena：太一
+Long：龙
+
+Trailblaze：开拓
+Destruction：毁灭
+Preservation：存护
+Hunt：巡猎
+Erudition：智识
+Elation：欢愉
+Remembrance：记忆
+Equilibrium：均衡
+Nihility：虚无
+Abundance：丰饶
+Harmony：同谐
+Beauty：纯美
+Propagation：繁育
+Enigmata：神秘
+Voracity：贪饕
+Finality：终末
+Order：秩序
+Permanence：不朽
+
 通用词条
 // 此区域不区分大小写用于翻译通用概念
-"Honkai: Star Rail" = 崩坏星穹铁道
+Honkai = 崩坏
+Star Rail：星穹铁道
+conductor：列车长
+pilot：领航员
+former pilot：前任领航员
+pilot the Express：驾驶星穹列车
 Herta Space Station：黑塔空间站
 Master Control Zone：主控舱段
 Base Zone：基座舱段
@@ -262,30 +308,10 @@ Graphia Academy：绘世学院
 Dovebrook District：鸽川区
 "World's End Tavern"：「世界尽头」酒馆
 
-//星神
-Aeon：星神
-Akivili：开拓
-Nanook：毁灭
-Qlipoth：存护
-Lan：巡猎
-Nous：智识
-Aha：欢愉
-Elation：欢愉
-Fuli：记忆
-HooH：均衡
-IX：虚无
-Yaoshi：丰饶
-Xipe：同谐
-Idrila：纯美
-Tayzzyronth：繁育
-Mythus：神秘
-Oroboros：贪饕
-Terminus：终末
-Long：不朽
-
 //剧情概念
 Path：命途
 Emanator：令使
+Aeon：星神
 Lord of Annihilation：绝灭大君
 //绝灭大君
 Zephyro：焚风
