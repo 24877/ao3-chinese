@@ -1,4 +1,4 @@
-版本号：1.0.3
+版本号：1.0.4
 维护者：你
 更新时间：2026-11-26
 
@@ -11,11 +11,15 @@ March 7th：三月七
 March：三月
 Evernight：长夜月
 Dan Heng：丹恒
+Dan Feng：丹枫
 Himeko：姬子
 Welt Yang = 瓦尔特·杨
 Pom-Pom：帕姆
 Sunday：星期日
 Express：列车
+Shush = 闭嘴
+Astral Express Crew：星穹列车组
+Express Crew：列车组
 
 //黑塔空间站
 Herta：黑塔
@@ -51,6 +55,8 @@ Luocha：罗刹
 Jingliu：镜流
 Dan Heng·Imbibitor Lunae：丹恒·饮月
 Imbibitor Lunae：饮月君
+Previous Imbibitor Lunae：前任饮月君
+Yueyu：月御
 Feixiao：飞霄
 Jiaoqiu：椒丘
 Moze：貊泽
@@ -141,7 +147,10 @@ Demiurge：德谬歌
 Phainon：白厄
 Snowy：小白
 Kaosulana：卡厄斯兰那
+Khaslana：卡厄斯兰那
 Castorice：遐蝶
+Eurypon = 欧利庞
+Gorgo = 戈尔戈
 Mydei：万敌
 Mydeimos：迈德漠斯
 Cerydra：刻律德菈
@@ -308,6 +317,7 @@ Duomension City：二维市
 Graphia Academy：绘世学院
 Dovebrook District：鸽川区
 "World's End Tavern"：「世界尽头」酒馆
+Flame Reaver：盗火行者
 
 //剧情概念
 Path：命途
