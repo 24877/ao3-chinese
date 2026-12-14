@@ -98,7 +98,9 @@ Kirara:绮良良
 Raiden Shogun = 雷电 将军
 Beelzebul ＝ 巴尔泽布
 Baal ＝ 巴尔
-Ei:影
+Raiden Ei ＝ 雷电 影
+Puppet Raiden Shogun：人偶雷电将军
+Shogun puppet：人偶将军
 Yumemizuki Mizuki = 梦见月 瑞希
 Xiangling:香菱
 Keqing:刻晴
