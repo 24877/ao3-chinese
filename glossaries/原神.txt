@@ -1,4 +1,4 @@
-版本号:1.0.0
+版本号:1.0.1
 维护者:你
 更新时间:2026-11-20
 
@@ -49,7 +49,9 @@ Kunikuzushi:国崩
 Arlecchino:阿蕾奇诺
 The Knave:「仆人」
 Peruere:佩露薇利
+Kong：空
 Aether:空
+Ying：荧
 Lumine:荧
 Zhongli:钟离
 Xianyun:闲云
@@ -60,6 +62,7 @@ Ineffa:伊涅芙
 Kujou Sara = 九条 裟罗
 Xinyan:辛焱
 Xiao:魈
+Alatus：金鹏
 Baizhu:白术
 Eula Lawrence = 优菈·劳伦斯
 Dahlia:塔利雅
@@ -982,7 +985,7 @@ Dove‑Branch Year:鸽子衔枝之年
 
 
 通用词条
-
+Genshin Impact：原神
 //常见物品
 Mora:摩拉
 Original Resin:原粹树脂
