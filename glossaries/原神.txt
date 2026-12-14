@@ -1,4 +1,4 @@
-版本号:1.0.1
+版本号:1.0.2
 维护者:你
 更新时间:2026-11-20
 
@@ -77,6 +77,7 @@ Sigewinne:希格雯
 Clorinde:克洛琳德
 Neuvillette:那维莱特
 Furina:芙宁娜
+Focalors ＝ 芙卡洛斯
 Chevreuse:夏沃蕾
 Chiori:千织
 Emilie:艾梅莉埃
@@ -94,7 +95,9 @@ Gorou:五郎
 Sangonomiya Kokomi = 珊瑚宫 心海
 Shikanoin Heizou = 鹿野院 平藏
 Kirara:绮良良
-Raiden Shogun:雷电将军
+Raiden Shogun = 雷电 将军
+Beelzebul ＝ 巴尔泽布
+Baal ＝ 巴尔
 Ei:影
 Yumemizuki Mizuki = 梦见月 瑞希
 Xiangling:香菱
@@ -138,6 +141,7 @@ Xilonen:希诺宁
 Iansan:伊安珊
 Chasca:恰斯卡
 Mavuika:玛薇卡
+Xbalanque ＝ 希巴拉克
 Ororon:欧洛伦
 Varesa:瓦雷莎
 Cyno:赛诺
@@ -230,6 +234,7 @@ Guizhong:归终
 Decarabian:迭卡拉庇安
 Havria:哈夫里亚
 Rukkhadevata:大慈树王
+Buer ＝ 布耶尔
 Greater Lord Rukkhadevata:大慈树王
 Lesser Lord Kusanali:小吉祥草王
 Makoto:真
@@ -238,8 +243,6 @@ Morax:摩拉克斯
 Apep:阿佩普
 King Deshret:赤王
 Deshret:赤王
-
-
 
 //全部地区及相关专有名词
 Misty Shoal:雾灵渚
@@ -983,9 +986,27 @@ The Funerary Year:葬火之年
 "Year of the Ark's Opening":方舟开启之年
 Dove‑Branch Year:鸽子衔枝之年
 
-
 通用词条
 Genshin Impact：原神
+Elemental Dragon：元素龙
+Dragon Sovereign：龙王
+Hydro Dragon Sovereign：水龙王
+Archon：执政
+Anemo Archon：风神
+Geo Archon：岩神
+Electro Archon：雷神
+Dendro Archon：草神
+Hydro Archon：水神
+Pyro Archon：火神
+Cryo Archon：冰神
+God of Freedom：自由之神
+God of Contracts：契约之神
+God of Eternity：永恒之神
+God of Wisdom：智慧之神
+God of Justice：正义之神
+God of War：战争之神
+Rex Lapis：岩王帝君
+Authority：权能
 //常见物品
 Mora:摩拉
 Original Resin:原粹树脂
@@ -1250,13 +1271,13 @@ Tidalga:汐藻
 
 
 //元素反应
-Pyro:火（元素）
-Hydro:水（元素）
-Dendro:草（元素）
-Electro:雷（元素）
-Anemo:风（元素）
-Cryo:冰（元素）
-Geo:岩（元素）
+Pyro:火
+Hydro:水
+Dendro:草
+Electro:雷
+Anemo:风
+Cryo:冰
+Geo:岩
 Overloaded:超载
 Burning:燃烧
 Crystalize:结晶
