@@ -1,4 +1,4 @@
-版本号：1.0.4
+版本号：1.0.5
 维护者：你
 更新时间：2026-11-26
 
@@ -6,28 +6,36 @@
 //星穹列车
 Stelle：星
 Caelus：穹
+Cae = 穹
+Caelu = 穹
+Stel = 星
 Little Gray：小灰
 March 7th：三月七
 March：三月
 Evernight：长夜月
 Dan Heng：丹恒
 Himeko：姬子
+Himiko：姬子
 Welt Yang = 瓦尔特·杨
 Pom-Pom：帕姆
+Pompom：帕姆
 Sunday：星期日
 Express：列车
 Shush = 闭嘴
 Astral Express Crew：星穹列车组
 Express Crew：列车组
+Wonweek = 万维克
 
 //黑塔空间站
 Herta：黑塔
 The Herta：大黑塔
+Madam Herta：黑塔女士
 Asta：艾丝妲
 Arlan：阿兰
 
 //雅利洛六号
 Seele：希儿
+Cocolia Rand = 可可利亚·兰德
 Bronya Rand = 布洛妮娅·兰德
 Gepard Landau = 杰帕德·朗道
 Serval Landau = 希露瓦·朗道
@@ -36,6 +44,8 @@ Clara：克拉拉
 Hook：虎克
 Pela：佩拉
 Natasha：娜塔莎
+Grand Guardian：大守护者
+Silvermane Guards：银鬃铁卫
 
 //仙舟联盟
 Jing Yuan：景元
@@ -72,6 +82,7 @@ Blade：刃
 Ren：刃
 Kafka：卡芙卡
 Silver Wolf：银狼
+Silverwolf：银狼
 Firefly：流萤
 SAM：萨姆
 Sam：萨姆
@@ -81,7 +92,7 @@ Elio：艾利欧
 Jade：翡翠
 Numby：账账
 Topaz：托帕
-Yelena：叶莲娜
+Jelena：叶琳娜
 Aventurine：砂金
 Kakavasha：卡卡瓦夏
 Sugilite：舒俱
@@ -97,23 +108,32 @@ Diamond：钻石
 Ruan Mei = 阮·梅
 Screwllum：螺丝咕姆
 Stephen Lloyd = 斯蒂芬·劳艾德
+Polka Kakamond = 波尔卡·卡卡目
+Rubert：鲁珀特
+Rubert II：鲁珀特二世
+Yu Qingtu：余清涂
+Silent Lord：寂静领主
+Primitive Doctor：原始博士
+Seat #1：第一席
+Seat #84：第84席
 
 //博识学会
 Dr. Ratio：真理医生
-Ratio：拉帝奥
-Veritas：维里塔斯
 Veritas Ratio = 维里塔斯·拉帝奥
 
 //流光忆庭
 Black Swan：黑天鹅
 //焚化工
 Dahlia：大丽花
+Constance = 康士坦丝 
+Duke Inferno：冥火大公
 
 //巡海游侠
 Acheron：黄泉
 Boothill：波提欧
 Rappa：乱破
-The Unshackled：不死途
+Ashveil = 不死途
+La Mancha：拉曼查
 
 //匹诺康尼
 Robin：知更鸟
@@ -146,7 +166,6 @@ Cyrene：昔涟
 Demiurge：德谬歌
 Phainon：白厄
 Snowy：小白
-Kaosulana：卡厄斯兰那
 Khaslana：卡厄斯兰那
 Castorice：遐蝶
 Eurypon = 欧利庞
@@ -157,7 +176,7 @@ Cerydra：刻律德菈
 Hysilens：海瑟音
 Helektra：海列屈拉
 
-//欢愉（？）
+//欢愉
 Sparxie：火花
 Evanescia：绯英
 Kukiye：朽叶
@@ -175,6 +194,7 @@ Calypso：卡吕普索
 Gnaeus：格奈乌斯
 Polyxia：波吕茜亚
 Murata Graphia = 无量塔·绘世
+Motoko = 素子
 
 Titan：泰坦
 Passage：门径
@@ -255,7 +275,13 @@ Order：秩序
 Permanence：不朽
 
 通用词条
-// 此区域不区分大小写用于翻译通用概念
+Stelle：星
+Caelus：穹
+Himeko：姬子
+Herta：黑塔
+HSR = HSR
+Galactic Baseballer：银河球棒侠
+Script：剧本
 Honkai = 崩坏
 Star Rail：星穹铁道
 conductor：列车长
@@ -280,7 +306,7 @@ Everwinter Hill：永冬岭
 Corridor of Fading Echoes：残响回廊
 Pillars of Creation：造物之柱
 Restricted Zone：铁卫禁区
-The Xianzhou Luofu：仙舟「罗浮」
+Xianzhou Luofu = 仙舟 罗浮
 Central Starskiff Haven：星槎海中枢
 Cloudford：流云渡
 Exalting Sanctum：长乐天
@@ -299,7 +325,7 @@ Clock Studios Theme Park：克劳克影视乐园
 Penacony Grand Theater：匹诺康尼大剧院
 SoulGlad™ Scorchsand Audition Venue：苏乐达™热砂海选会场
 Dewlight Pavilion：朝露公馆
-The Radiant Feldspar：晖长石号
+Radiant Feldspar：晖长石号
 "A Child's Dream"：稚子的梦
 Paperfold University College：折纸大学学院
 Amphoreus：翁法罗斯
@@ -337,9 +363,10 @@ Stellaron：星核
 Trailblazer：开拓者
 The Nameless：无名客
 Astral Express：星穹列车
+Stellaron Hunter：星核猎手
 Stellaron Hunters：星核猎手
 Antimatter Legion：反物质军团
-The Xianzhou Alliance：仙舟联盟
+Xianzhou Alliance：仙舟联盟
 Genius Society：天才俱乐部
 Intelligentsia Guild：博识学会
 Interastral Peace Corporation：星际和平公司
@@ -348,13 +375,14 @@ Annihilation Gang：泯灭帮
 Denizens of Abundance：丰饶民
 Galaxy Rangers：巡海游侠
 Garden of Recollection：流光忆庭
-The Cremators：焚化工
+Cremator：焚化工
+Cremators：焚化工
 History Fictionologists：虚构史学家
-The Arbitrators：仲裁官
+Arbitrators：仲裁官
 Ten Stonehearts：石心十人
 Stonehearts：石心
 Cornerstone：基石
-the Amber Lord：琥珀王
+Amber Lord：琥珀王
 Phantasmoon：幻月
 Phantasmoon Games：幻月游戏
 Imagenae：幻造种
@@ -362,3 +390,7 @@ Wishpower：愿力
 Canvas Age：入画时代
 the era of the World in Canvas：画中世界
 Aha the Elation：欢愉星神
+Chrysos Heir：黄金裔
+Aedes Elysiae：哀丽秘榭
+Coreflame：火种
+Flame-Chase：逐火
