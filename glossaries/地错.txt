@@ -1,4 +1,4 @@
-版本号：1.0.2
+版本号：1.0.3
 维护者：你
 更新时间：2026-10-28
 
@@ -13,6 +13,7 @@ Sanjouno Haruhime = 三条野·春姬
 
 // —— 洛基眷族 ——
 Loki = 洛基
+Aiz Wallenstein = 艾丝·华伦斯坦
 Ais Wallenstein = 艾丝·华伦斯坦
 Finn Deimne = 芬恩·迪姆那
 Riveria Ljos Alf = 里维莉雅·利欧斯·阿尔弗
@@ -71,6 +72,7 @@ Xenos = 异端儿
 
 通用词条
 // —— 世界观与组织 ——
+DanMachi：地错
 Orario：欧拉丽
 Labyrinth City：迷宫都市
 Dungeon：地下城
