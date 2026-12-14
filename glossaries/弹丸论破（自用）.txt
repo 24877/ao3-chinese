@@ -1,4 +1,4 @@
-版本号：1.2.33
+版本号：1.2.34
 维护者：你
 更新时间：2026-11-15
 
@@ -26,6 +26,7 @@ Kamukamu：神座
 Kamuhina：神座-日向
 Kamunata：神座-日向
 Komaeda Nagito = 狛枝 凪斗
+Komeada：狛枝
 Komeda：狛枝
 Komada：狛枝
 Naito：凪斗
@@ -148,6 +149,9 @@ Hoshi Ryoma = 星 龙马
 Momota Kaito = 百田 解斗
 Yumeno Himiko = 梦野 秘密子
 Yonaga Angie = 夜长 安洁
+Maki Roll：魔姬卷
+Maki-Roll：魔姬卷
+Saiouma：最王
 
 // 绝望篇/未来篇 角色
 Kizakura Koichi = 黄樱 公一
