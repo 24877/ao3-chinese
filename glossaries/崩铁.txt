@@ -14,7 +14,7 @@ March：三月
 Evernight：长夜月
 Dan Heng：丹恒
 Himeko：姬子
-Welt Yang瓦尔特·杨
+Welt Yang = 瓦尔特·杨
 Pom-Pom：帕姆
 Sunday：星期日
 
@@ -28,21 +28,16 @@ Arlan：阿兰
 //雅利洛六号
 
 Seele：希儿
-Bronya：布洛妮娅
-Bronya Rand=布洛妮娅·兰德
-Gepard：杰帕德
-Gepard Landau：杰帕德·朗道
-Serval：希露瓦
-Serval Landau：希露瓦·朗道
-Lynx：玲可
-Lynx Landau：玲可·朗道
+Bronya Rand = 布洛妮娅·兰德
+Gepard Landau = 杰帕德·朗道
+Serval Landau = 希露瓦·朗道
+Lynx Landau = 玲可·朗道
 Clara：克拉拉
 Hook：虎克
 Pela：佩拉
 Natasha：娜塔莎
 
 //仙舟联盟
-
 Jing Yuan：景元
 Fu Xuan：符玄
 Yanqing：彦卿
@@ -57,7 +52,7 @@ Guinaifen：桂乃芬
 Huohuo：藿藿
 Luocha：罗刹
 Jingliu：镜流
-Dan Heng·Imbibitor Lunae=丹恒·饮月
+Dan Heng·Imbibitor Lunae：丹恒·饮月
 Imbibitor Lunae：饮月君
 Feixiao：飞霄
 Jiaoqiu：椒丘
@@ -71,7 +66,6 @@ Yingxing：应星
 Danfeng：丹枫
 
 //星核猎手
-
 Blade：刃
 Ren：刃
 Kafka：卡芙卡
@@ -82,9 +76,7 @@ Sam：萨姆
 Elio：艾利欧
 
 //公司
-
 Jade：翡翠
-Topaz & Numby=托帕&账账
 Numby：账账
 Topaz：托帕
 Yelena：叶莲娜
@@ -100,50 +92,41 @@ Agate：玛瑙
 Diamond：钻石
 
 //天才俱乐部
-
-Ruan Mei=阮·梅
+Ruan Mei = 阮·梅
 Screwllum：螺丝咕姆
-Stephen Lloyd：斯蒂芬·劳艾德
+Stephen Lloyd = 斯蒂芬·劳艾德
 
 //博识学会
-
 Dr. Ratio：真理医生
 Ratio：拉帝奥
 Veritas：维里塔斯
-Veritas Ratio=维里塔斯·拉帝奥
+Veritas Ratio = 维里塔斯·拉帝奥
 
 //流光忆庭
-
 Black Swan：黑天鹅
 
 //焚化工
-
 Dahlia：大丽花
 
 //巡海游侠
-
 Acheron：黄泉
 Boothill：波提欧
 Rappa：乱破
 The Unshackled：不死途
 
 //匹诺康尼
-
 Robin：知更鸟
 Gallagher：加拉赫
 Misha：米沙
 
 //愚者
-
 Sampo：桑博
 Sparkle：花火
 
 //纯美骑士
-
 Argenti：银枝
 
 //黄金裔
-
 Aglaea：阿格莱雅
 Aya：阿雅
 Hyacine：风堇
@@ -170,19 +153,18 @@ Hysilens：海瑟音
 Helektra：海列屈拉
 
 //欢愉（？）
-
 Sparxie：火花
 Evanescia：绯英
 Kukiye：朽叶
 Nihilux：虚照
 
 //npc
-
-Zandar One Kuwabara=赞达尔·壹·桑原
+Zandar One Kuwabara：赞达尔·壹·桑原
+Zandar Kuwabara = 赞达尔·桑原
 Lygus：来古士
 Lycurgus：吕枯耳戈斯
 Skott：斯科特
-Lyndon Skott=林登·斯科特
+Lyndon Skott = 林登·斯科特
 Mem：迷迷
 Calypso：卡吕普索
 Gnaeus：格奈乌斯
@@ -221,7 +203,7 @@ Lance of Fury：天谴之矛
 Nikador：尼卡多利
 Death：死亡
 Hand of Shadow：灰黯之手
-Thanatos：塞纳托斯,
+Thanatos：塞纳托斯
 Trickery：诡计
 Coin of Whimsy：翻飞之币
 Zagreus：扎格列斯
@@ -229,15 +211,14 @@ Zagreus：扎格列斯
 
 通用词条
 // 此区域不区分大小写用于翻译通用概念
-
-“honkai:star rail”=崩坏：星穹铁道
+“honkai:star rail” = 崩坏：星穹铁道
 Herta Space Station：黑塔空间站
 Master Control Zone：主控舱段
 Base Zone：基座舱段
 Storage Zone：收容舱段
 Supply Zone：支援舱段
 Jarilo-VI：雅利洛-Ⅵ
-Belobog贝洛伯格
+Belobog：贝洛伯格
 Outlying Snow Plains：城郊雪原
 Backwater Pass：边缘通路
 Rivet Town：铆钉镇
@@ -284,10 +265,9 @@ Consternation Starzone：失魂星域
 Duomension City：二维市
 Graphia Academy：绘世学院
 Dovebrook District：鸽川区
-"World's End" Tavern=「世界尽头」酒馆
+"World's End" Tavern：「世界尽头」酒馆
 
 //星神
-
 Aeon：星神
 Akivili：开拓
 Nanook：毁灭
@@ -309,7 +289,6 @@ Terminus：终末
 Long：不朽
 
 //剧情概念
-
 Path：命途
 Emanator：令使
 Lord of Annihilation：绝灭大君
