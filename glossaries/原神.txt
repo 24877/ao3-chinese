@@ -1,9 +1,9 @@
-版本号:1.0.2
+版本号:1.0.3
 维护者:你
 更新时间:2026-11-20
 
 词条
-//可玩角色
+//可玩角色  通用词条在第991行
 Sandrone:桑多涅
 Marionette:「木偶」
 Marionette Guillotin = 小玛丽安·吉约丹
@@ -989,6 +989,7 @@ The Funerary Year:葬火之年
 Dove‑Branch Year:鸽子衔枝之年
 
 通用词条
+Traveler：旅行者
 Genshin Impact：原神
 Elemental Dragon：元素龙
 Dragon Sovereign：龙王
