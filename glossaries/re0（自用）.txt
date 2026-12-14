@@ -1,4 +1,4 @@
-版本号：1.0.21
+版本号：1.0.22
 维护者：你
 更新时间：2026-10-29
 
@@ -103,10 +103,10 @@ El Goa = 埃尔·唤火
 El Huma = 埃尔·修玛
 El Minya = 埃尔·密尼亚
 Mynia：密尼亚
-"Re:ゼロから始める異世界生活" = Re 从零开始的异世界生活
-"Re:Zero Starting Life in Another World (Anime)" = Re 从零开始的异世界生活
-"Re:Zero" = Re Zero
-"Re:ゼロから始める異世界生活 | Re:Zero Starting Life in Another World (Anime)" = Re 从零开始的异世界生活
+"Re:ゼロから始める異世界生活" = 从零开始的异世界生活
+"Re:Zero Starting Life in Another World (Anime)" = 从零开始的异世界生活
+"Re:Zero" = re0
+"Re:ゼロから始める異世界生活 | Re:Zero Starting Life in Another World (Anime)" = 从零开始的异世界生活
 
 通用词条
 // 此区域不区分大小写，用于翻译通用概念
