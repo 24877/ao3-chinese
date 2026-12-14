@@ -1267,7 +1267,6 @@ neesan：姐姐
 nee：姐
 Jiji：爷爷
 ojii：爷爷
-“-kun”：君
 Himesama：公主大人
 Hime：公主
 -sama：大人
@@ -1276,7 +1275,6 @@ Hime：公主
 -oji：叔
 -ji：叔
 -ba：姨
--chan：酱
 teme：混蛋
 dobe：笨蛋
 baka：笨蛋
