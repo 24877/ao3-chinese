@@ -127,7 +127,7 @@ Mika Schmidt = 米卡·施密特
 Mualani:玛拉妮
 Kachina:卡齐娜
 Kinich:基尼奇
-K'uhul Ajaw = 库胡勒·阿乔
+"K'uhul Ajaw" = 库胡勒·阿乔
 Almighty Dragonlord:伟大圣龙
 Citlali:茜特菈莉
 Granny Itztli:黑曜石奶奶
@@ -202,7 +202,7 @@ The Wise:贤者
 The Visionary:预言家
 Gold:黄金
 The Foul:极恶骑
-The Five Sinners of Khaenri'ah:坎瑞亚的「五大罪人」
+"The Five Sinners of Khaenri'ah":坎瑞亚的「五大罪人」
 Rhinedottir:莱茵多特
 Sage-Lord of Fungi:蕈之贤主
 Zoya Snezhevna = 佐娅 雪奈茨芙娜
@@ -247,8 +247,8 @@ Bubble Pool:浮沤泊
 Golden Hall:金屋
 Nuur Stone Circle:努尔寂石阵列
 The Eye of Ibni-Belum:伊比尼伯龙之眼
-Traveler's Crater:旅者环形山
-Ungien's Circle:乌吉恩圈
+"Traveler's Crater":旅者环形山
+"Ungien's Circle":乌吉恩圈
 Curtain-Form Blackbody Containment Lab:幕形态黑体物质笼实验室
 Moontide Sea:月荡海
 Moongazer:望月者号
@@ -312,7 +312,7 @@ Hiisi Island:希汐岛
 Sanctum of the Oathkeeper:守誓者的圣所
 Silvermoon Hall:银月之庭
 Light-Bathed Platform:沐光之台
-Crab Tsar's Palace:蟹之主的宫殿
+"Crab Tsar's Palace":蟹之主的宫殿
 Thunderclap Reef:雷图礁
 Frostmoon Enclave:霜月之坊
 Lempo Isle:伦波岛
@@ -369,7 +369,7 @@ Hills of Barsom:跋松顶
 Tree of Dreams, Vanarana:桓那兰那的梦之树
 Vamadha:桓摩达
 Nod-Krai:挪德卡莱
-Stormterror's Lair:风龙废墟
+"Stormterror's Lair":风龙废墟
 Teyvat:提瓦特
 Celestia:天空岛
 
@@ -404,11 +404,11 @@ Dornman Port:荆夫港
 Geyser Realm:泉之境
 Musk Reef:马斯克礁
 Windblume Festival:风花节
-The Mages' Tea Party:魔女的茶会
+"The Mages' Tea Party":魔女的茶会
 Baron Bunny:兔兔伯爵
 Lupical:卢皮卡
 Jumpy Dumpty:蹦蹦炸弹
-Sparks 'n' Splash:轰轰火花
+"Sparks 'n' Splash":轰轰火花
 Dodoco:嘟嘟可
 Holy Lyre der Himmel:天空之琴
 Ludi Harpastum:羽球节
@@ -450,15 +450,15 @@ Chenyu Vale:沉玉谷
 The Chasm:层岩巨渊
 Fuao Vale:伏鳌谷
 The Surface:地面矿区
-The Chasm's Maw:巨渊之口
+"The Chasm's Maw":巨渊之口
 Cinnabar Cliff:丹砂崖
 Glaze Peak:琉璃峰
 Tiangong Gorge:天工峡
 Lumberpick Valley:采樵谷
-The Chasm: Underground Mines:层岩巨渊 地下矿区
+"The Chasm: Underground Mines":层岩巨渊 地下矿区
 Ad-Hoc Main Tunnel:临时主矿道
-The Serpent's Cave:巨蛇岩洞
-The Chasm: Main Mining Area:巨渊主矿区
+"The Serpent's Cave":巨蛇岩洞
+"The Chasm: Main Mining Area":巨渊主矿区
 Underground Waterway:地下水泽
 Stony Halls:崎岖石厅
 Nameless Ruins:无名遗迹
@@ -473,7 +473,7 @@ Teatree Slope:古茶树坡
 Yaodie Valley:药蝶谷
 Chizhang Wall:赤璋城垣
 Chiwang Terrace:赤望台
-Carp's Rest:锦落庭
+"Carp's Rest":锦落庭
 Mt. Xuanlian:悬练山
 Adeptus:仙人
 Adepti:仙人
@@ -505,18 +505,18 @@ Mikage Furnace:御影炉心
 Kujou Encampment:九条阵屋
 Musoujin Gorge:无想刃狭间
 Higi Village:绯木村
-Serpent's Head:蛇神之首
+"Serpent's Head":蛇神之首
 Jakotsu Mine:蛇骨矿洞
 Sangonomiya Shrine:珊瑚宫
 Bourou Village:望泷村
 Mouun Shrine:矇云神社
 Suigetsu Pool:水月池
 Enkanomiya:渊下宫
-The Serpent's Bowels:蛇肠之道
+"The Serpent's Bowels":蛇肠之道
 The Narrows:狭间之街
 Dainichi Mikoshi:大日御舆
 Evernight Temple:常夜灵庙
-The Serpent's Heart:蛇心之地
+"The Serpent's Heart":蛇心之地
 Vishap Research Lab:龙蜥研究所
 Seirai Island:清籁岛
 Koseki Village:越石村
@@ -562,7 +562,7 @@ Ardravi Valley:阿陀河谷
 Port Ormos:奥摩斯港
 Vimara Village:维摩庄
 Devantaka Mountain:降诸魔山
-Dev's Cavern:迪弗旧窟
+"Dev's Cavern":迪弗旧窟
 Lokapala Jungle:护世森
 Mawtiyima Forest:无郁稠林
 The Palace of Alcazarzaray:卡萨扎莱宫
@@ -572,7 +572,7 @@ Apam Woods:水天丛林
 Ruins of Dahri:荼诃之座
 Caravan Ribat:喀万驿
 Grove of Dreams:梦景林莽
-The Rain's End:雨的尽头
+"The Rain's End":雨的尽头
 Vissudha Field:二净甸
 Fane of Ashvattha:觉王之殿
 Lost Nursery:失落的苗圃
@@ -598,7 +598,7 @@ Opet Hall:祝祭厅
 Great Hall of Truths:衡准大厅
 Duat Hall:渡厄厅
 Sekhem Hall:权杖厅
-Aaru's Shut:阿如的倒影
+"Aaru's Shut":阿如的倒影
 Great Red Sand:大赤沙海
 Desert of Hadramaveth:千壑沙地
 Tanit Camps:塔尼特露营地
@@ -606,17 +606,17 @@ Wadi Al-Majuj:巨人峡谷
 The Temples Forsaken:神弃殿阁
 Safhe Shatranj:「神的棋盘」
 Passage of Ghouls:亡者狭廊
-Qusayr Al-Inkhida':愚妄行宫
+"Qusayr Al-Inkhida'":愚妄行宫
 Mt. Damavand:达马山
 Wounded Shin Valley:折胫谷
 The Sands of Three Canals:「三运河之地」
 Debris of Panjvahe:「五绿洲」的孑遗
 Wenut Tunnels:沙虫隧道
-Gurabad's Ruin - Temple of Deshret:居尔城墟 赤王神殿
-Liloupar's Cell:镇灵监牢
+"Gurabad's Ruin - Temple of Deshret":居尔城墟 赤王神殿
+"Liloupar's Cell":镇灵监牢
 Bayt Al-Hayah:生命之殿
 Bayt Al-Muazzam:君王之殿
-Deshret's Glass Goblet:「赤王的水晶杯」
+"Deshret's Glass Goblet"：赤王的水晶杯
 The Orchard of Pairidaeza:永恒绿洲
 Eternal Oasis:永恒绿洲
 Gavireh Lajavard:荒石苍漠
@@ -712,7 +712,7 @@ Merusea Village:海沫村
 "Source of All Waters: The Great Fontaine Lake":万水之源·大枫丹湖
 Elton Trench:埃尔顿海沟
 Salacia Plain:塞洛海原
-Chemin de L'Espoir:希望之路
+"Chemin de L'Espoir"：希望之路
 Thalatta Submarine Canyon:塔拉塔海谷
 Institute of Natural Philosophy:自然哲学学院
 Annapausis:安眠处
@@ -777,21 +777,21 @@ Tepeacac Rise:隆崛坡
 Basin of Unnumbered Flames:万火之瓯
 Huitztli Hill:柴薪之丘
 Stadium of the Sacred Flame:圣火竞技场
-Stadium of the Sacred Flame: Chuwen Fair:圣火竞技场 楚汶市集
-Stadium of the Sacred Flame: Temple of Pax:圣火竞技场 帕克斯神庙
+"Stadium of the Sacred Flame: Chuwen Fair":圣火竞技场 楚汶市集
+"Stadium of the Sacred Flame: Temple of Pax":圣火竞技场 帕克斯神庙
 Tablet of Tona:煅石之轮
-Speaker's Chamber:话事处
+"Speaker's Chamber":话事处
 Coatepec Mountain:踞石山
 "Scions of the Canopy":「悬木人」
 Teticpac Peak:彩石顶
 Ancestral Temple:祖遗庙宇
-Abandoned Temple's Sanctuary of Offerings:遗留庙宇的祭奠所
+"Abandoned Temple's Sanctuary of Offerings":遗留庙宇的祭奠所
 Phlogiston Extraction Research Center:燃素开采研究所
 Toyac Springs:涌流地
 "People of the Springs":「流泉之众」
 Ameyalco Waters:溶水域
 The Upper Sanctum:浮土静界
-Firethief's Secret Isle:窃火者密岛
+"Firethief's Secret Isle":窃火者密岛
 "Flower-Feather Clan":「花羽会」
 "Masters of the Night-Wind":「烟谜主」
 "Collective of Plenty":「沃陆之邦」
@@ -803,10 +803,10 @@ Sacrificial Altar of Enigmatic Land:谜土祭祀场
 Ochkanatlan:奥奇卡纳塔
 Furnace of Fiery Embers:烬火炽燃所
 Ashflow Street:流灰之街
-Vision Serpent's Sanctum:幻蛇之宫
+"Vision Serpent's Sanctum":幻蛇之宫
 Vucub Caquix Tower:火鹦之塔
-Old Core of Chu'ulel:旧日的统律之心
-Core of Chu'ulel:统律之心
+"Old Core of Chu'ulel":旧日的统律之心
+"Core of Chu'ulel":统律之心
 Cradle of Fleeting Dreams:空梦的起始
 Nursery of Nightmares:噩梦的温床
 Isle of Tozoz:托佐兹之岛
@@ -847,8 +847,8 @@ Tsaritsa:冰之女皇
 Belyi Tsar:白沙皇
 Fire-Water:火水
 
-Khaenri'ah:坎瑞亚
-Khaenri'ahn:坎瑞亚人 / 坎瑞亚的
+"Khaenri'ah":坎瑞亚
+"Khaenri'ahn":坎瑞亚人 / 坎瑞亚的
 Crimson Moon:赤月
 Eclipse:黑日
 Simulanka:希穆兰卡
@@ -872,13 +872,13 @@ Moonchanter:咏月使
 Abyss Order:深渊教团
 Treasure Hoarders:盗宝团
 The Eremites:镀金旅团
-Adventurers' Guild:冒险家协会
+"Adventurers' Guild":冒险家协会
 Knights of Favonius:西风骑士团
 Church of Favonius:西风教会
 Gunnhildr Clan:古恩希尔德家族
 Ragnvindr Clan:莱艮芬德家族
 Lawrence Clan:劳伦斯家族
-Benny's Adventure Team:班尼冒险团
+"Benny's Adventure Team":班尼冒险团
 Hexenzirkel:魔女会
 Liyue Qixing:璃月七星
 Qixing of Liyue:璃月七星
@@ -913,7 +913,7 @@ Corps of Thirty:三十人团
 Ayn Al-Ahmar:阿赫玛尔之眼
 Gilded Journey:金砂之旅
 Blazing Beasts:炽光猎兽
-Deshret's Relics:神王之遗
+"Deshret's Relics":神王之遗
 Dakan Al-Ahmar:阿赫玛尔之须
 Tanit tribe:塔尼特部族
 Order of Skeptics:矫论团
@@ -929,7 +929,7 @@ Maison Gardiennage:执律庭
 Maison Ordalie:检律庭
 Maison Gestion:复律庭
 Marechaussee Phantom:逐影庭
-Hotel Bouffes d'ete:布法蒂公馆
+"Hotel Bouffes d'ete":布法蒂公馆
 Confrerie of Cabriere:卡布里埃商会
 The Narzissenkreuz Ordo:水仙十字结社
 Narzissenkreuz Institute:水仙十字院
@@ -977,7 +977,7 @@ Abyss Realm:深渊界
 Dark Sea:暗之外海
 Sea of Clouds:云海
 The Funerary Year:葬火之年
-Year of the Ark's Opening:方舟开启之年
+"Year of the Ark's Opening":方舟开启之年
 Dove‑Branch Year:鸽子衔枝之年
 
 
@@ -1002,7 +1002,7 @@ Shrine of Depth:地灵龛
 Elemental Monument:元素方碑
 Anemogranum:风种子
 Anemograna:风种子
-Geogranum岩种子
+Geogranum：岩种子
 Geograna:岩种子
 Electrogranum:雷种子
 Electrograna:雷种子
@@ -1059,7 +1059,7 @@ Jamikayomars:阎迦由玛
 Irminsul:世界树
 Wall of Samiel:防沙壁
 tumbleweed:风滚草
-Suda's Flow:须陀流心
+"Suda's Flow":须陀流心
 Ruin Golem:遗迹巨像
 Energy Extraction Device:能量提取装置
 Plinth of the Secret Rites:秘仪台座
@@ -1100,7 +1100,7 @@ Flower of Sanctity:圣洁之花
 Spenta Heart:慈心
 Khvarena Monument:灵光碑
 BA Fragment:跋灵
-Oratrice Mecanique d'Analyse Cardinale:谕示裁定枢机
+"Oratrice Mecanique d'Analyse Cardinale":谕示裁定枢机
 Oratrice:谕示机
 aquabus:巡轨船
 Fontemer Seagrass:原海海草
@@ -1204,7 +1204,7 @@ Breacher Primus:隙境原体
 Fontemer Aberrant:原海异种
 Armored Crab:重甲蟹
 Sternshield Crab:坚盾重甲蟹
-Hunter's Ray:猎刀鳐
+"Hunter's Ray":猎刀鳐
 Blubberbeast:膨膨兽
 Ball Octopus:球球章鱼
 Hat Jellyfish:帽子水母
