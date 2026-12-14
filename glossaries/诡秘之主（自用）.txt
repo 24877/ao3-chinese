@@ -1,4 +1,4 @@
-版本号：1.0.16
+版本号：1.0.17
 维护者：你
 更新时间：2026-11-18
 
@@ -215,6 +215,19 @@ Kalvetua：卡维图瓦
 Admiral of Blood：血之上将
 Senor：塞尼奥尔
 Bayam：拜亚姆
+Giant King：巨人王
+Aurmir：奥尔米尔
+Dragon of Imagination：空想之龙
+Ankewelt：安格尔威德
+Elf King：精灵王
+Soniathrym：苏尼亚索列姆
+Sanguine Ancestor：血族始祖
+Phoenix Ancestor：不死鸟始祖
+Gregrace：格蕾嘉莉
+Mutated King：异种王
+Kvastir：克瓦希图恩
+Annihilation Demonic Wolf：毁灭魔狼
+Flegrea：弗雷格拉
 
 Amon：阿蒙
 Adam：亚当
@@ -259,7 +272,6 @@ Balam：拜朗
 Bansy：班西
 Forsaken Land of the Gods：神弃之地
 War of Four Emperors：四皇之战
-Sanguine：血族
 Blessed：眷者
 Luck Enhancement Ritual：转运仪式
 Chief：首席
