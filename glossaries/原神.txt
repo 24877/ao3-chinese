@@ -53,6 +53,7 @@ Kong：空
 Aether:空
 Ying：荧
 Lumine:荧
+Paimon：派蒙
 Zhongli:钟离
 Xianyun:闲云
 Barbara Pegg = 芭芭拉·佩奇
