@@ -1,4 +1,4 @@
-版本号：1.0.0
+版本号：1.0.1
 维护者：你
 更新时间：2026-11-26
 
@@ -205,13 +205,14 @@ Zagreus：扎格列斯
 
 通用词条
 // 此区域不区分大小写用于翻译通用概念
-"honkai:star rail" = 崩坏星穹铁道
+"Honkai: Star Rail" = 崩坏星穹铁道
 Herta Space Station：黑塔空间站
 Master Control Zone：主控舱段
 Base Zone：基座舱段
 Storage Zone：收容舱段
 Supply Zone：支援舱段
-Jarilo-VI：雅利洛-Ⅵ
+Jarilo：雅利洛
+Jarilo-VI：雅利洛六号
 Belobog：贝洛伯格
 Outlying Snow Plains：城郊雪原
 Backwater Pass：边缘通路
