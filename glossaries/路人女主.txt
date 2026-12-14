@@ -1,12 +1,12 @@
-版本号：1.0.0
+版本号：1.0.1
 维护者：你
 更新时间：2026-10-28
 
 词条
 // 此区域区分大小写，用于翻译人名等专有名词
 Aki Tomoya = 安艺 伦也
-Katou Megumi = 加藤 惠
-Sawamura Spencer Eriri = 泽村 斯潘塞 英梨梨
+Kato Megumi = 加藤 惠
+Sawamura Spencer Eriri = 泽村·斯潘塞·英梨梨
 Kasumigaoka Utaha = 霞之丘 诗羽
 Hyodo Michiru = 冰堂 美智留
 Hashima Izumi = 波岛 出海
