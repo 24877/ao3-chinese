@@ -1,4 +1,4 @@
-版本号：1.0.2
+版本号：1.0.3
 维护者：你
 更新时间：2026-11-26
 
@@ -57,7 +57,7 @@ Moze：貊泽
 Lingsha：灵砂
 Yunli：云璃
 Huaiyan：怀炎
-Yaoguang：爻光
+Yao Guang：爻光
 Baiheng：白珩
 Yingxing：应星
 Danfeng：丹枫
@@ -165,6 +165,7 @@ Mem：迷迷
 Calypso：卡吕普索
 Gnaeus：格奈乌斯
 Polyxia：波吕茜亚
+Murata Graphia = 无量塔·绘世
 
 Titan：泰坦
 Passage：门径
