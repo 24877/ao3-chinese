@@ -3,8 +3,6 @@
 更新时间：2026-11-26
 
 词条
-//角色
-
 //星穹列车
 Stelle：星
 Caelus：穹
@@ -19,14 +17,12 @@ Pom-Pom：帕姆
 Sunday：星期日
 
 //黑塔空间站
-
 Herta：黑塔
 The Herta：大黑塔
 Asta：艾丝妲
 Arlan：阿兰
 
 //雅利洛六号
-
 Seele：希儿
 Bronya Rand = 布洛妮娅·兰德
 Gepard Landau = 杰帕德·朗道
@@ -104,7 +100,6 @@ Veritas Ratio = 维里塔斯·拉帝奥
 
 //流光忆庭
 Black Swan：黑天鹅
-
 //焚化工
 Dahlia：大丽花
 
@@ -208,10 +203,9 @@ Trickery：诡计
 Coin of Whimsy：翻飞之币
 Zagreus：扎格列斯
 
-
 通用词条
 // 此区域不区分大小写用于翻译通用概念
-“honkai:star rail” = 崩坏：星穹铁道
+"honkai:star rail" = 崩坏星穹铁道
 Herta Space Station：黑塔空间站
 Master Control Zone：主控舱段
 Base Zone：基座舱段
@@ -240,16 +234,16 @@ Scalegorge Waterscape：鳞渊境
 Fyxestroll Garden：绥园
 Penacony：匹诺康尼
 The Reverie：「白日梦」酒店
-The Reverie (Reality)「白日梦」酒店-现实
+The Reverie (Reality)：「白日梦」酒店-现实
 The Reverie (Dreamscape)：「白日梦」酒店-梦境
 Golden Hour：黄金的时刻
-Dream's Edge：筑梦边境
+"Dream's Edge"：筑梦边境
 Clock Studios Theme Park：克劳克影视乐园
 Penacony Grand Theater：匹诺康尼大剧院
 SoulGlad™ Scorchsand Audition Venue：苏乐达™热砂海选会场
 Dewlight Pavilion：朝露公馆
 The Radiant Feldspar：晖长石号
-A Child's Dream：稚子的梦
+"A Child's Dream"：稚子的梦
 Paperfold University College：折纸大学学院
 Amphoreus：翁法罗斯
 Okhema：圣城奥赫玛
@@ -265,7 +259,7 @@ Consternation Starzone：失魂星域
 Duomension City：二维市
 Graphia Academy：绘世学院
 Dovebrook District：鸽川区
-"World's End" Tavern：「世界尽头」酒馆
+"World's End Tavern"：「世界尽头」酒馆
 
 //星神
 Aeon：星神
