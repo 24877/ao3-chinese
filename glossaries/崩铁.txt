@@ -1,4 +1,4 @@
-版本号：1.0.5
+版本号：1.0.6
 维护者：你
 更新时间：2026-11-26
 
@@ -344,6 +344,9 @@ Graphia Academy：绘世学院
 Dovebrook District：鸽川区
 "World's End Tavern"：「世界尽头」酒馆
 Flame Reaver：盗火行者
+Stellar Jade：星琼
+Stellar Jades：星琼
+Oneiric Shard：古老梦华
 
 //剧情概念
 Path：命途
