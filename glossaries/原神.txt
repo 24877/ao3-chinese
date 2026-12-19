@@ -1,4 +1,4 @@
-版本号:1.0.3
+版本号:1.0.4
 维护者:你
 更新时间:2026-11-20
 
@@ -160,6 +160,14 @@ Faruzan:珐露珊
 Kaveh:卡维
 Nahida:纳西妲
 Sethos:赛索斯
+Nukvah：诺迦法
+The Everlasting Speaker：亘古常言者
+Divine Throne：神之座
+Cloud Retainer：留云借风真君
+Three-Eyed Five-Fold Adepti：三眼五显仙人
+Raiden Makoto ＝ 雷电 真
+Kagemusha：影武者
+Dual Archons：双生魔神
 
 //重要NPC
 Fagio:法洁欧
