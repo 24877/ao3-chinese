@@ -1,0 +1,241 @@
+版本号：1.0.0
+维护者：你
+更新时间：2026-12-14
+
+词条
+Wise = 哲
+Belle = 铃
+Phaethon = 法厄同
+Anby Demara = 安比·德玛拉
+Nicole Demara = 妮可·德玛拉
+Nekomiya Mana = 猫宫 又奈
+Billy Kid = 比利·奇德
+Starlight Billy = 星徽·比利
+Anton Ivanov = 安东·伊万诺夫
+Ben Bigger = 本·比格
+Grace Howard = 格莉丝·霍华德
+Koleda Belobog = 珂蕾妲·贝洛伯格
+Alexandrina Sebastiane = 亚历山德丽娜·莎芭丝缇安
+Corin Wickes = 可琳·威克斯
+Ellen Joe = 艾莲·乔
+Von Lycaon = 冯·莱卡恩
+Soldier 11：11号
+Trigger = 扳机
+Seed = 席德
+Orphie Magnusson = 奥菲丝·马格努森
+Magus = 鬼火
+Soldier 0 Anby = 零号·安比
+Asaba Harumasa = 浅羽 悠真
+Hoshimi Miyabi = 星见 雅
+Soukaku = 苍角
+Tsukishiro Yanagi = 月城 柳
+Jane Doe = 简·杜
+Qingyi = 青衣
+Seth Lowell = 赛斯·洛威尔
+Zhu Yuan = 朱鸢
+Luciana de Montefio = 露西亚娜·德·蒙特夫
+Lucy = 露西
+Burnice White = 柏妮思·怀特
+Caesar King = 凯撒·金
+Lighter = 莱特
+Piper Wheel = 派派·韦尔
+Pulchra Fellini = 波可娜·费雷尼
+Ju Fufu = 橘 福福
+Pan Yinhu = 潘 引壶
+Ye Shunguang = 叶 瞬光
+Yixuan = 仪玄
+Hugo Vlad = 雨果·弗拉德
+Vivian Banshee = 薇薇安·班希
+Lycaon = 莱卡恩
+Aria = 爱芮
+Nangong Yu = 南宫 羽
+Sunna = 千夏
+Norma Hollowell = 诺姆·霍洛威尔
+Velina Airgid = 维琳娜·艾尔吉德
+Claret Flint = 克拉蕾·弗林特
+Roxy Ifrita = 洛克茜·伊芙丽塔
+Pryce = 普赖斯
+Severian Lowell = 赛维里安·洛威尔
+Cissia = 希希芙
+Sigrid de L’Azur = 希格莉德·德·拉祖尔
+Pyrois = 佩洛伊斯
+Remielle Dan = 蕾米埃尔·丹
+Promeia = 普罗米娅
+Zhao = 照
+Banyue = 般岳
+Dialyn = 琉音
+Phoenix = 菲欧妮
+Alice Thymefield = 爱丽丝·泰姆菲尔德
+Komano Manato = 狛野 真斗
+Lucia Ukinami = 卢西娅·浮波
+Yuzuha = 柚叶
+Yidhari = 伊德海莉
+Astra Yao = 耀 嘉音
+Evelyn Chevalier = 伊芙琳·舒瓦利耶
+Cunning Hares = 狡兔屋
+Belobog Heavy Industries = 白祇重工
+Victoria Housekeeping = 维多利亚家政
+Obol Squad = 奥波勒斯小队
+Silver Squad = 白银小队
+Hollow Special Operations Section 6 = 对空六课
+Section 6：六课
+Criminal Investigation Special Response Team = 刑侦特勤组
+Sons of Calydon = 卡吕冬之子
+Yunkui Summit = 云岿山
+Mockingbird = 反舌鸟
+Angels of Delusion = 妄想天使
+Krampus Compliance Authority = 坎卜斯黑枝
+Spook Shack = 怪啖屋
+Stars of Lyra = 天琴座
+External Strategy Department = 外务筹策局
+Airgid Flint Workshop = 弗林特工坊
+Roscaelifer = 罗斯凯利法
+Airspace Patrol Department = 空域巡戍局
+Metropolitan Order Division = 都市秩序部
+Phaethon = 法厄同
+New Eridu = 新艾利都
+Old Eridu = 旧艾利都
+Hollow Zero = 零号空洞
+Lumina Square = 光映广场
+Sixth Street = 六分街
+Ballet Twins = 芭蕾双子
+Briant Harbor = 布里安特港
+Port Elpis = 港口 埃尔庇斯
+Waifei Peninsula = 卫非地
+Chenghui Ping = 澄辉坪
+Blazewood = 野火镇
+Reverb Arena = 回声竞技场
+Outer Ring = 外环
+Sailume Bay = 绮梦湾
+Dream Resort = 绮梦度假村
+Minerva Storm Zone = 密涅瓦风暴带
+TOPS = 典范财团联合会
+HAND = 空洞事务无害化对策局
+Public Security = 治安局
+Random Play = 录像店
+Inter-Knot = 绳网
+
+通用词条
+Agent：代理人
+Bangboo：邦布
+Thiren：希人
+Hollow：空洞
+Ether：以太
+Proxy：绳匠
+Proxies：绳匠
+Bangboo：邦布
+Combat Power：战力
+Specialty：特性
+Attack：强攻
+Stun：击破
+Support：支援
+Defense：防护
+Anomaly：异常
+Rupture：命破
+Physical：物理
+Fire：火
+Ice：冰
+Electric：电
+Ether：以太
+Frost：烈霜
+Honed Edge：凛刃
+Auric Ink：玄墨
+Damage Type：打击类型
+Strike：打击
+Slash：斩击
+Pierce：穿透
+W-Engine：音擎
+Drive Disc：驱动盘
+Disc Drive：音轨
+Core Skill：核心技
+EX Special Attack：强化特殊技
+Ultimate：终结技
+Assist：支援突击
+Dodge Counter：闪避反击
+Parry：招架支援
+Quick Assist：快速支援
+Follow-Up Attack：追击
+Aftershock：余震
+Anomaly Mastery：异常掌控
+Anomaly Proficiency：异常精通
+Impact：冲击力
+Sheer Force：贯穿力
+CRIT Rate：暴击率
+CRIT DMG：暴击伤害
+PEN Ratio：穿透率
+PEN：穿透值
+ATK：攻击力
+HP：生命值
+DEF：防御力
+Polychrome：菲林
+Monochrome：菲林底片
+Denny：丁尼
+Master Tape：原装母带
+Encrypted Master Tape：加密母带
+Residual Signal：信号余波
+En-Nies：嗯呢币
+Battery Charge：电量
+Ether Battery：以太电池
+Boopon：邦布券
+Investigator Log：调查员记录
+Plating Agent：晶质镀剂
+Gear Coin：齿轮硬币
+Shiyu Defense：式舆防卫战
+Deadly Assault：危局强袭战
+Card Mode：卡牌模式
+TV Mode：电视模式
+Signal Search：调频
+Banner：卡池
+Pity：保底
+Pull：抽卡
+Daily：日常
+Dailies：每日活动
+Rotation：循环
+Stagger：硬直
+Boss：首领
+Elite：精英
+Mini Boss：小首领
+Annihilator：湮灭者
+Sacred：牲鬼
+Drowned One：溺想者
+Carcass：以骸
+Remote Raid：远程突袭
+Bounty：赏金任务
+Area Patrol：区域巡逻
+Routine Cleanup：定期清剿
+Hollow Suppression：空洞肃清
+Faction：阵营
+Factions：阵营
+Agent Record：代理人记录
+Agent Focus：代理人特写
+Bangboo Core：邦布核心
+Bangboo Plug-In：邦布插件
+Bangboo System：邦布系统
+W-Engine Battery：蓄电池
+Random Play：录像店
+Video Store：录像店
+Sixth Street：六分街
+Cinema：影画
+Skin：时装
+Outfit：时装
+Costume：时装
+Cutscene：过场动画
+Story：剧情
+Agent Story：代理人秘闻
+Commission：委托
+Trust：信赖
+Trust Level：信赖等级
+Gift：礼物
+Chat：闲聊
+Text Message：短信
+Phone Call：来电
+Inter-Knot Level：绳网等级
+Renting Voucher：租借凭证
+Dossier：档案
+Intel：情报
+Bounty Commission：悬赏委托
+Fast Track：急速追踪
+Scout Mission：侦察任务
+Exploration：探索
+Combat Mission：战斗委托
+Hazard：危险区
