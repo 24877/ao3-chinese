@@ -185,7 +185,6 @@ Baishi：百识
 Baiwen：百闻
 Baixiao：百晓
 Dainslief：戴因斯雷布
-La Signora：女士
 
 //重要NPC
 Fagio:法洁欧
@@ -214,7 +213,7 @@ Balachko:「巴拉奇科」
 "Sovereign ruler":「至高领主」
 Priestess of Floral Candles and Skyborne Feathers:「花烛与风羽的司巫」
 The Fair Lady:「女士」
-La Signora:席诺拉
+La Signora:女士
 Rosalyne Kruzchka Lohefalter = 罗莎琳·克鲁兹希卡·洛厄法特
 Crimson Witch of Embers:焚尽的炽炎魔女
 Regrator:「富人」
