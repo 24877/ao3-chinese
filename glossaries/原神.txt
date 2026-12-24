@@ -1,4 +1,4 @@
-版本号:1.0.4
+版本号:1.0.5
 维护者:你
 更新时间:2026-11-20
 
@@ -168,6 +168,23 @@ Three-Eyed Five-Fold Adepti：三眼五显仙人
 Raiden Makoto ＝ 雷电 真
 Kagemusha：影武者
 Dual Archons：双生魔神
+Kleiner Kerl ＝ 克莱纳·科尔
+Seamus Pegg ＝ 西蒙·佩奇
+Frederica Gunnhildr ＝ 芙蕾德莉卡·古恩希尔德
+Astromancer Barbeloth Trismegistus ＝ 亚斯妥曼瑟·芭比洛斯·崔斯梅姬斯图斯
+Timmy：提米
+Timmie：提米
+Bonanus ＝ 伐难
+Zhiyi：知易
+Theofan：提奥凡
+Yusupov：尤苏波夫
+Uncle Tian：天叔
+Kong | Aether：空
+Ying | Lumine：荧
+Baishi：百识
+Baiwen：百闻
+Baixiao：百晓
+Dainslief：戴因斯雷布
 
 //重要NPC
 Fagio:法洁欧
@@ -254,6 +271,40 @@ Morax:摩拉克斯
 Apep:阿佩普
 King Deshret:赤王
 Deshret:赤王
+
+Yaksha：夜叉
+Sibling：血亲
+Honorary Knight：荣誉骑士
+Acting Grand Master：代理团长
+Grand Master：团长
+Good Hunter：猎鹿人
+Good Hunter Restaurant：猎鹿人餐馆
+"Angel's Share"：天使的馈赠
+"Cat's Tail"：猫尾酒馆
+Goth Grand Hotel：歌德大酒店
+Spark Knight：火花骑士
+Seeker：寻觅者
+"Adepti Seeker's Stove"：寻仙的美食家
+Tianshu：天枢
+Tianxuan：天璇
+Tianji：天玑
+Tianquan：天权
+Yuheng：玉衡
+Kaiyang：开阳
+Yaoguang：瑶光
+Tianshu Star：天枢星
+Tianxuan Star：天璇星
+Tianji Star：天玑星
+Tianquan Star：天权星
+Yuheng Star：玉衡星
+Kaiyang Star：开阳星
+Yaoguang Star：瑶光星
+Yuehai Pavilion：月海亭
+Yujing Terrace：玉京台
+Eight Trades：八门
+Qixing General Secretary：七星秘书长
+Secretary to the Tianquan：天权星秘书
+N：N
 
 //全部地区及相关专有名词
 Misty Shoal:雾灵渚
@@ -494,7 +545,7 @@ Chiwang Terrace:赤望台
 Mt. Xuanlian:悬练山
 Adeptus:仙人
 Adepti:仙人
-Rite of Descension:请仙
+Rite of Descension:请仙典仪
 Rite of Parting:送仙典仪
 Exuvia:仙祖法蜕
 karma:业障
@@ -997,9 +1048,46 @@ The Funerary Year:葬火之年
 "Year of the Ark's Opening":方舟开启之年
 Dove‑Branch Year:鸽子衔枝之年
 
+//元素反应
+Pyro:火
+Hydro:水
+Dendro:草
+Electro:雷
+Anemo:风
+Cryo:冰
+Geo:岩
+Overloaded:超载
+Burning:燃烧
+Crystalize:结晶
+Electro-Charged:感电
+Frozen:冻结
+Melt:融化
+Superconduct:超导
+Swirl:扩散
+Vaporize:蒸发
+Bloom:绽放
+Sprawling Shot:蔓生弹
+Catalyze:激化
+Burgeon:烈绽放
+Hyperbloom:超绽放
+Quicken:原激化
+Aggravate:超激化
+Lunar Charged:月感电
+Lunar Bloom:月绽放
+Verdant Dew:草露
+Lunar Crystallize:月结晶
+Moondrift:月笼
+Stellar Conduct:星超导
+Starlight Prism:星辉棱晶
+Polestar Field:极星辉域
+
+Vision:神之眼
+
 通用词条
 Traveler：旅行者
 Genshin Impact：原神
+Alice:艾莉丝
+witch：魔女
 Elemental Dragon：元素龙
 Dragon Sovereign：龙王
 Hydro Dragon Sovereign：水龙王
@@ -1161,9 +1249,6 @@ Serenitea Pot:尘歌壶
 Neo Akasha Terminal:新型虚空终端
 Loom of Fate:命运的织机
 Inteyvat:因提瓦特
-Vision:神之眼
-
-
 
 //常见生物
 Kuuhenki:月灵
@@ -1265,7 +1350,6 @@ Boreas:玻瑞亚斯
 Kongamato:康加玛托
 Mountain King:山王
 
-
 //食材
 Sunsettia:日落果
 Sweet Flower:甜甜花
@@ -1280,38 +1364,3 @@ Ajilenakh Nut:枣椰
 Bulle Fruit:泡泡桔
 Marcotte:茉洁草
 Tidalga:汐藻
-
-
-//元素反应
-Pyro:火
-Hydro:水
-Dendro:草
-Electro:雷
-Anemo:风
-Cryo:冰
-Geo:岩
-Overloaded:超载
-Burning:燃烧
-Crystalize:结晶
-Electro-Charged:感电
-Frozen:冻结
-Melt:融化
-Superconduct:超导
-Swirl:扩散
-Vaporize:蒸发
-Bloom:绽放
-Sprawling Shot:蔓生弹
-Catalyze:激化
-Burgeon:烈绽放
-Hyperbloom:超绽放
-Quicken:原激化
-Aggravate:超激化
-Spread:蔓激化
-Lunar Charged:月感电
-Lunar Bloom:月绽放
-Verdant Dew:草露
-Lunar Crystallize:月结晶
-Moondrift:月笼
-Stellar Conduct:星超导
-Starlight Prism:星辉棱晶
-Polestar Field:极星辉域
