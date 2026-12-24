@@ -185,6 +185,7 @@ Baishi：百识
 Baiwen：百闻
 Baixiao：百晓
 Dainslief：戴因斯雷布
+La Signora：女士
 
 //重要NPC
 Fagio:法洁欧
