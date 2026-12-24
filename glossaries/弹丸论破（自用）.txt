@@ -1,4 +1,4 @@
-版本号：1.2.34
+版本号：1.2.35
 维护者：你
 更新时间：2026-11-15
 
@@ -17,6 +17,7 @@ you Ultimates：你们这些超高校级
 // 不区分大小写，自动处理复数与连字符
 // 2代 角色
 Hinata Hajime = 日向 创
+Haji：创
 Hajimeme：创酱
 Hinami：日七
 Kamukura Izuru = 神座 出流
@@ -215,6 +216,10 @@ Class 77：第77期生
 Class 78：第78期生
 Class 79：第79期生
 Canon：原作
+perjury：伪证
+perjury mechanic：伪证机制
+lying mechanic： 伪证机制
+THH：弹丸论破1
 Remnants of Despair：绝望残党
 Future Foundation：未来机关
 Motivation Video：动机影片
